@@ -147,6 +147,101 @@
     },
     {
      "name": {
+      "en": "Script assistant",
+      "es": "Asistente de guiones"
+     },
+     "short": {
+      "en": "Automates the repetitive work before each video",
+      "es": "Automatiza el trabajo repetitivo antes de cada vídeo"
+     },
+     "status": {
+      "en": "Delivered, in use",
+      "es": "Entregado y en uso"
+     },
+     "images": [
+      {
+       "src": "/img/p/script-assistant/1.webp",
+       "w": 2000,
+       "h": 1250,
+       "caption": {
+        "en": "What works: niche videos that beat their own channel's average many times over, each with why it worked (thumbnails and channels blurred)",
+        "es": "Lo que funciona: vídeos del nicho que multiplican la media de su propio canal, cada uno con el porqué (miniaturas y canales difuminados)"
+       }
+      },
+      {
+       "src": "/img/p/script-assistant/2.webp",
+       "w": 2000,
+       "h": 1250,
+       "caption": {
+        "en": "Home: she types an idea or asks what to record",
+        "es": "Inicio: escribe una idea o pide qué grabar"
+       }
+      },
+      {
+       "src": "/img/p/script-assistant/3.webp",
+       "w": 2000,
+       "h": 1250,
+       "caption": {
+        "en": "Three angles per idea, each with its length and what it is based on",
+        "es": "Tres enfoques por idea, cada uno con su duración y en qué se basa"
+       }
+      },
+      {
+       "src": "/img/p/script-assistant/4.webp",
+       "w": 2000,
+       "h": 1250,
+       "caption": {
+        "en": "The script, block by block with the suggested shot; titles, description and Shorts in the other tabs",
+        "es": "El guion, por bloques y con el plano sugerido; títulos, descripción y Shorts en las otras pestañas"
+       }
+      },
+      {
+       "src": "/img/p/script-assistant/6.webp",
+       "w": 2000,
+       "h": 1250,
+       "caption": {
+        "en": "Five title options and alternative hooks for the same video, in her voice",
+        "es": "Cinco opciones de título y ganchos alternativos para el mismo vídeo, con su voz"
+       }
+      },
+      {
+       "src": "/img/p/script-assistant/5.webp",
+       "w": 2000,
+       "h": 1250,
+       "caption": {
+        "en": "The ten checks before recording: here it flags a repeated phrase and a sponsorship to disclose",
+        "es": "Los diez filtros antes de grabar: aquí avisa de una expresión repetida y de un patrocinio que hay que declarar"
+       }
+      },
+      {
+       "svg": "<svg class=\"dg\" preserveaspectratio=\"xMinYMin meet\" role=\"img\" viewbox=\"0 0 620 330\">\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"270\" x=\"1\" y=\"1\"></rect>\n<text x=\"16\" y=\"28\"><tspan lang=\"en\">YouTube Data API</tspan><tspan lang=\"es\">YouTube Data API</tspan></text>\n<text class=\"s\" x=\"16\" y=\"48\"><tspan lang=\"en\">niche channels and their uploads</tspan><tspan lang=\"es\">canales del nicho y sus vídeos</tspan></text>\n<path class=\"l\" d=\"M136,64 V128\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" x=\"148\" y=\"92\"><tspan lang=\"en\">official API only,</tspan><tspan lang=\"es\">solo la API oficial,</tspan></text>\n<text class=\"s\" x=\"148\" y=\"108\"><tspan lang=\"en\">deleted after 30 days</tspan><tspan lang=\"es\">se borra a los 30 días</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"270\" x=\"1\" y=\"132\"></rect>\n<text x=\"16\" y=\"159\"><tspan lang=\"en\">Videos that worked</tspan><tspan lang=\"es\">Vídeos que funcionan</tspan></text>\n<text class=\"s\" x=\"16\" y=\"179\"><tspan lang=\"en\">times their channel's average, no AI</tspan><tspan lang=\"es\">veces la media de su canal, sin IA</tspan></text>\n<path class=\"l\" d=\"M136,195 V258\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" x=\"148\" y=\"223\"><tspan lang=\"en\">Gemini watches</tspan><tspan lang=\"es\">Gemini ve el vídeo</tspan></text>\n<text class=\"s\" x=\"148\" y=\"239\"><tspan lang=\"en\">the video by URL</tspan><tspan lang=\"es\">por su URL</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"270\" x=\"1\" y=\"262\"></rect>\n<text x=\"16\" y=\"289\"><tspan lang=\"en\">Why it worked</tspan><tspan lang=\"es\">Por qué funcionó</tspan></text>\n<text class=\"s\" x=\"16\" y=\"309\"><tspan lang=\"en\">hook, format and structure</tspan><tspan lang=\"es\">gancho, formato y estructura</tspan></text>\n<path class=\"l\" d=\"M272,293 H334\" marker-end=\"url(#ah)\"></path>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"280\" x=\"338\" y=\"262\"></rect>\n<text x=\"353\" y=\"289\"><tspan lang=\"en\">Claude writes</tspan><tspan lang=\"es\">Claude escribe</tspan></text>\n<text class=\"s\" x=\"353\" y=\"309\"><tspan lang=\"en\">3 angles, then the script in her voice</tspan><tspan lang=\"es\">3 enfoques y el guion en su voz</tspan></text>\n<path class=\"l\" d=\"M478,261 V198\" marker-end=\"url(#ah)\"></path>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"280\" x=\"338\" y=\"132\"></rect>\n<text x=\"353\" y=\"159\"><tspan lang=\"en\">10 checks, no AI</tspan><tspan lang=\"es\">10 filtros, sin IA</tspan></text>\n<text class=\"s\" x=\"353\" y=\"179\"><tspan lang=\"en\">figures, topics, brands, voice…</tspan><tspan lang=\"es\">cifras, temas, marcas, su voz…</tspan></text>\n<path class=\"l\" d=\"M478,131 V67\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" text-anchor=\"end\" x=\"468\" y=\"105\"><tspan lang=\"en\">rewrites or warns</tspan><tspan lang=\"es\">reescribe o avisa</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"280\" x=\"338\" y=\"1\"></rect>\n<text x=\"353\" y=\"28\"><tspan lang=\"en\">Script in Word and PDF</tspan><tspan lang=\"es\">Guion en Word y PDF</tspan></text>\n<text class=\"s\" x=\"353\" y=\"48\"><tspan lang=\"en\">ready to record</tspan><tspan lang=\"es\">listo para grabar</tspan></text>\n</svg>",
+       "caption": {
+        "en": "How it works: from the YouTube API to the script in Word",
+        "es": "Cómo funciona: de la API de YouTube al guion en Word"
+       }
+      }
+     ],
+     "say": {
+      "en": "A desktop app that takes the repetitive part of preparing each video off a YouTube creator's hands: checking what works in her niche, working out why, and turning an idea into a script. It finds the videos that beat their own channel's average many times over, explains what made them work and writes her a ready-to-record script in the way she talks. She works faster, the scripts come out better, and her time goes to the creative part. A 10-minute script costs €0.38, critics score the scripts 9.1 out of 10, and 12 versions have shipped, each one installing itself.",
+      "es": "Una app de escritorio que le quita a una creadora de YouTube la parte repetitiva de preparar cada vídeo: revisar qué funciona en su nicho, entender por qué y convertir una idea en guion. Busca los vídeos que han multiplicado la media de su propio canal, explica qué los hizo funcionar y le escribe un guion listo para grabar, con su forma de hablar. Ella trabaja más rápido, los guiones salen mejor y su tiempo va a la parte creativa. Un guion de 10 minutos cuesta 0,38 €, los críticos le dan un 9,1 sobre 10 y lleva 12 versiones publicadas, que se instalan solas."
+     },
+     "how": {
+      "en": "Claude writes and Gemini watches the videos; ten checks with no AI decide whether a script ships.",
+      "es": "Claude escribe y Gemini ve los vídeos; diez filtros sin IA deciden si el guion sale."
+     },
+     "links": [
+      {
+       "href": "mailto:romequinco@gmail.com?subject=Demo%20del%20asistente%20de%20guiones",
+       "label": {
+        "en": "Ask me for the demo",
+        "es": "Pídeme la demo"
+       }
+      }
+     ],
+     "slug": "script-assistant"
+    },
+    {
+     "name": {
       "en": "Briefly",
       "es": "Briefly"
      },

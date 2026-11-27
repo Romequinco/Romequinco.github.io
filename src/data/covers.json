@@ -906,5 +906,47 @@
    "en": "Repsol order book, every 5 s",
    "es": "Libro de órdenes de Repsol, cada 5 s"
   }
+ },
+ "script-assistant": {
+  "kpis": [
+   {
+    "v": "€0.38",
+    "ves": "0,38 €",
+    "l": {
+     "en": "per 10-min script",
+     "es": "por guion de 10 min"
+    }
+   },
+   {
+    "v": "9.1/10",
+    "ves": "9,1/10",
+    "l": {
+     "en": "critics' score",
+     "es": "nota de los críticos"
+    }
+   },
+   {
+    "v": "12",
+    "l": {
+     "en": "versions shipped",
+     "es": "versiones publicadas"
+    }
+   }
+  ],
+  "brand": "#E8707C",
+  "images": [
+   {
+    "src": "/img/p/script-assistant/portada.webp",
+    "w": 1600,
+    "h": 1389,
+    "caption": null
+   },
+   {
+    "src": "/img/p/script-assistant/portada-inicio.webp",
+    "w": 1600,
+    "h": 1000,
+    "caption": null
+   }
+  ]
  }
 }

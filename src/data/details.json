@@ -1454,5 +1454,58 @@
     }
    }
   ]
+ },
+ "script-assistant": {
+  "year": "2026",
+  "role": {
+   "en": "Solo, from proposal to delivery",
+   "es": "En solitario, de la propuesta a la entrega"
+  },
+  "context": {
+   "en": "Triarii Consulting · client",
+   "es": "Triarii Consulting · cliente"
+  },
+  "stack": [
+   "Python",
+   "Claude (Pydantic AI)",
+   "Gemini",
+   "YouTube Data API",
+   "NiceGUI",
+   "SQLite",
+   "PyInstaller",
+   "Velopack + Cloudflare R2"
+  ],
+  "sections": [
+   {
+    "title": {
+     "en": "The problem",
+     "es": "El problema"
+    },
+    "body": {
+     "en": "<p>Before every recording there was a lot of work that isn't creative: going through the niche's channels, guessing which videos had worked and why, and turning an idea into a script. Generic AI chats didn't help much: the texts were correct but didn't sound like her, with made-up figures and promises she can't make.</p>",
+     "es": "<p>Antes de cada grabación había mucho trabajo que no es creativo: repasar los canales del nicho, adivinar qué vídeos habían funcionado y por qué, y pasar una idea a guion. Los chats de IA genéricos ayudaban poco: los textos eran correctos pero no sonaban a ella, con cifras inventadas y promesas que no puede hacer.</p>"
+    }
+   },
+   {
+    "title": {
+     "en": "What it does",
+     "es": "Qué hace"
+    },
+    "body": {
+     "en": "<p>It automates that work end to end and leaves her what only she can do: choose and record.</p><ul><li><b>What works</b>: videos from the last 18 months with far more views than their own channel's average, with filters and the reasons behind each one.</li><li><b>Three angles per idea</b>, each with its length and what it rests on: a video that worked, the calendar or her own history.</li><li><b>The script</b>: hook, body and close with suggested shots, plus titles, description and Shorts, at her measured speaking pace and naming only products she really uses. «Ask for changes» redoes only what she asks for and keeps versions.</li><li>Before it reaches her, every script passes ten checks: length, structure, her voice, copying, banned topics, brands, cosmetic claims, sounding like AI, figures and her products.</li><li>It exports to Word and PDF, has a monthly spend cap and updates itself.</li></ul>",
+     "es": "<p>Automatiza ese trabajo de principio a fin y le deja lo que solo ella puede hacer: elegir y grabar.</p><ul><li><b>Lo que funciona</b>: los vídeos de los últimos 18 meses con muchas más visitas que la media de su propio canal, con filtros y el porqué de cada uno.</li><li><b>Tres enfoques por idea</b>, cada uno con su duración y en qué se basa: un vídeo que funcionó, el calendario o su propio historial.</li><li><b>El guion</b>: gancho, desarrollo y cierre con los planos sugeridos, además de títulos, descripción y Shorts, a su ritmo de habla medido y nombrando solo productos que usa de verdad. «Pedir cambios» rehace solo lo que pide y guarda versiones.</li><li>Antes de llegar a ella, cada guion pasa diez filtros: duración, estructura, su voz, anticopia, temas prohibidos, marcas, claims cosméticos, que no suene a IA, cifras y sus productos.</li><li>Exporta a Word y PDF, tiene un tope de gasto al mes y se actualiza sola.</li></ul>"
+    }
+   },
+   {
+    "title": {
+     "en": "How it's built",
+     "es": "Cómo está hecho"
+    },
+    "body": {
+     "en": "<p>A Python desktop app (NiceGUI in a native window), packaged with PyInstaller and shipped with Velopack from a Cloudflare R2 bucket, so every new version installs itself. Data comes only from the official YouTube API and is deleted after 30 days; Gemini watches public videos by URL; Claude, through Pydantic AI, suggests the angles and writes. The ten checks are plain functions: the model never produces a figure, and any number in a script has to exist in the stored data.</p><p>593 tests run on recorded calls, and every real call goes through a spend ledger with a monthly cap. Prompts are versioned and scored by critics and a blind panel; a new version only ships if it wins.</p>",
+     "es": "<p>Una app de escritorio en Python (NiceGUI en una ventana nativa), empaquetada con PyInstaller y distribuida con Velopack desde un bucket de Cloudflare R2, así que cada versión nueva se instala sola. Los datos salen solo de la API oficial de YouTube y se borran a los 30 días; Gemini ve los vídeos públicos por URL; Claude, con Pydantic AI, propone los enfoques y escribe. Los diez filtros son funciones normales: el modelo nunca produce una cifra, y cualquier número del guion tiene que existir en los datos guardados.</p><p>593 tests corren sobre llamadas grabadas, y cada llamada real pasa por un libro de gastos con tope mensual. Los prompts van versionados y los puntúan críticos y un panel a ciegas; una versión nueva solo se publica si gana.</p>"
+    }
+   }
+  ]
  }
 }
