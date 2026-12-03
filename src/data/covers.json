@@ -948,5 +948,39 @@
     "caption": null
    }
   ]
+ },
+ "fund-kid-pipeline": {
+  "kpis": [
+   {
+    "v": "170/170",
+    "l": {
+     "en": "fields right on hand-checked KIDs",
+     "es": "campos correctos en KID revisados"
+    }
+   },
+   {
+    "v": "68",
+    "l": {
+     "en": "KIDs from 3 fund managers",
+     "es": "KID de 3 gestoras"
+    }
+   },
+   {
+    "v": "~$1–2",
+    "ves": "~1–2 $",
+    "l": {
+     "en": "a month, all deployed",
+     "es": "al mes, todo desplegado"
+    }
+   }
+  ],
+  "tech": {
+   "en": "Bedrock with strict output, Terraform",
+   "es": "Bedrock con salida estricta, Terraform"
+  },
+  "data": {
+   "en": "68 KIDs from Bestinver, Cobas and Azvalor",
+   "es": "68 KID de Bestinver, Cobas y Azvalor"
+  }
  }
 }

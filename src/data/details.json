@@ -1507,5 +1507,60 @@
     }
    }
   ]
+ },
+ "fund-kid-pipeline": {
+  "year": "2026",
+  "role": {
+   "en": "Team of 3",
+   "es": "Equipo de 3"
+  },
+  "context": {
+   "en": "MIAX master's, Instituto BME · Cloud",
+   "es": "Máster MIAX, Instituto BME · Cloud"
+  },
+  "stack": [
+   "AWS",
+   "Bedrock",
+   "Terraform",
+   "GitHub Actions",
+   "FastAPI",
+   "Aurora PostgreSQL",
+   "Lambda",
+   "Streamlit + stlite",
+   "Pydantic",
+   "pytest"
+  ],
+  "sections": [
+   {
+    "title": {
+     "en": "The problem",
+     "es": "El problema"
+    },
+    "body": {
+     "en": "<p>Every fund sold to retail investors in the EU publishes a KID (key information document, PRIIPs): about three pages with the ISIN, the risk indicator from 1 to 7, the recommended holding period and the costs. The data is public, but it sits in PDFs spread across each manager's website, each in its own format.</p><p>The assignment asked for at least 2 sources and 15 KIDs, extraction with a Bedrock model and structured output, PostgreSQL with no duplicates, an API, a web app, and Terraform deployed from GitHub Actions. We covered 3 managers and 68 KIDs: Bestinver 41, Cobas 22 and Azvalor 5.</p>",
+     "es": "<p>Todo fondo que se vende a minoristas en la UE publica un KID (documento de datos fundamentales, PRIIPs): unas tres páginas con el ISIN, el indicador de riesgo de 1 a 7, el periodo de mantenimiento recomendado y los costes. El dato es público, pero está en PDF repartidos por la web de cada gestora, cada una con su formato.</p><p>La práctica pedía al menos 2 fuentes y 15 KID, extracción con un modelo de Bedrock y salida estructurada, PostgreSQL sin duplicados, una API, una aplicación web y Terraform desplegado desde GitHub Actions. Cubrimos 3 gestoras y 68 KID: Bestinver 41, Cobas 22 y Azvalor 5.</p>"
+    }
+   },
+   {
+    "title": {
+     "en": "How it's built",
+     "es": "Cómo está hecho"
+    },
+    "body": {
+     "en": "<p>The capture reads robots.txt, pauses between requests and only downloads what changed. Each PDF is stored in S3 under its SHA-256, which is also its identity in the database: processing a document twice duplicates nothing. The three KID pages go to Kimi K3.1 on Bedrock, which has to call a tool in strict mode whose schema comes from a single Pydantic class. For each field it first quotes the KID sentence and then gives the value, and each quote is then checked against the document.</p><p>The data lives in Aurora Serverless v2, queried through the Data API and paused when idle. A FastAPI in a Lambda container serves 8 read-only routes, including a natural-language search that also uses strict output. The app is the same Streamlit code running in the browser with stlite, from S3 and CloudFront: about $0 a month against about $80 on ECS. Terraform in two roots, GitHub Actions with OIDC and no keys, a deploy on every push, a weekly batch that emails the KIDs that changed, and 134 tests that run without AWS.</p>",
+     "es": "<p>La captura lee el robots.txt, hace pausas entre peticiones y solo descarga lo que cambió. Cada PDF se guarda en S3 con su SHA-256, que es también su identidad en la base de datos: procesar dos veces un documento no duplica nada. Las tres páginas del KID van a Kimi K3.1 en Bedrock, que tiene que llamar a una herramienta en modo estricto cuyo esquema sale de una única clase de Pydantic. Para cada campo cita primero la frase del KID y después da el valor, y luego se comprueba cada cita contra el documento.</p><p>Los datos viven en Aurora Serverless v2, consultada con la Data API y en pausa cuando no se usa. Una API FastAPI en un contenedor de Lambda sirve 8 rutas de solo lectura, entre ellas un buscador en lenguaje natural que también usa salida estricta. La aplicación es el mismo código de Streamlit ejecutado en el navegador con stlite, desde S3 y CloudFront: unos 0 $ al mes frente a unos 80 $ en ECS. Terraform en dos raíces, GitHub Actions con OIDC y sin claves, despliegue en cada push, un lote semanal que avisa por correo de los KID que cambian y 134 tests que corren sin AWS.</p>"
+    }
+   },
+   {
+    "title": {
+     "en": "Results",
+     "es": "Resultados"
+    },
+    "body": {
+     "en": "<p>On 17 KIDs checked by hand, Kimi gets 170 of 170 fields right and 680 of 680 quotes appear in the document and match their value. Nova 2 Lite, without strict mode, gets 159 of 170: it leaves a whole KID empty and reads a risk of 7 where the KID says 5. A rule-based extractor also gets 170 of 170, but it was written by studying those same KIDs, so it is an overfitted baseline. The master's account allows no Anthropic, OpenAI or xAI models, and Kimi was the only one left with strict mode.</p><p>Extracting the 68 KIDs cost about $3.5 once, each new KID about $0.05, and the whole deployment about $1–2 a month. Limits: the database paused when idle, so the first query after a while was slow, the search can read the same question slightly differently between calls, the reference set was annotated by one person, and the GitHub role has broader permissions than it needs.</p>",
+     "es": "<p>Sobre 17 KID revisados a mano, Kimi acierta 170 de 170 campos y 680 de 680 citas aparecen en el documento y cuadran con su valor. Nova 2 Lite, sin modo estricto, acierta 159 de 170: deja vacío un KID entero y lee un riesgo de 7 donde el KID dice 5. Un extractor por reglas también acierta 170 de 170, pero se escribió estudiando esos mismos KID, así que es una línea base sobreajustada. La cuenta del máster no permite modelos de Anthropic, OpenAI ni xAI, y Kimi era el único que quedaba con modo estricto.</p><p>Extraer los 68 KID costó unos 3,5 $ una vez, cada KID nuevo unos 0,05 $, y todo lo desplegado unos 1–2 $ al mes. Límites: la base de datos se pausaba sin uso, así que la primera consulta tras un rato era lenta, el buscador puede interpretar la misma pregunta algo distinto entre llamadas, la referencia la anotó una sola persona y el rol de GitHub tiene más permisos de los que necesita.</p>"
+    }
+   }
+  ]
  }
 }

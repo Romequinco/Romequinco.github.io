@@ -703,6 +703,87 @@
     },
     {
      "name": {
+      "en": "Fund KIDs on AWS",
+      "es": "KID de fondos en AWS"
+     },
+     "short": {
+      "en": "68 fund KIDs read with Bedrock and served from AWS",
+      "es": "68 KID de fondos leídos con Bedrock y servidos desde AWS"
+     },
+     "status": null,
+     "images": [
+      {
+       "src": "/img/p/fund-kid-pipeline/arquitectura.webp",
+       "w": 1600,
+       "h": 764,
+       "caption": {
+        "en": "The architecture: the managers' websites, GitHub Actions, S3, Bedrock, Aurora, Lambda, SNS and CloudFront, all in Terraform",
+        "es": "La arquitectura: las webs de las gestoras, GitHub Actions, S3, Bedrock, Aurora, Lambda, SNS y CloudFront, todo en Terraform"
+       }
+      },
+      {
+       "src": "/img/p/fund-kid-pipeline/ficha.webp",
+       "w": 1440,
+       "h": 900,
+       "caption": {
+        "en": "A fund page in the app: the ten fields, each with the KID sentence it comes from and whether it could be verified",
+        "es": "La ficha de un fondo en la aplicación: los diez campos, cada uno con la frase del KID de la que sale y si se pudo verificar"
+       }
+      },
+      {
+       "src": "/img/p/fund-kid-pipeline/precision.webp",
+       "w": 1422,
+       "h": 816,
+       "caption": {
+        "en": "Accuracy on 17 hand-checked KIDs: Kimi K3.1 in strict mode, rules written on those same KIDs, and Nova 2 Lite without strict mode",
+        "es": "Precisión sobre 17 KID revisados a mano: Kimi K3.1 en modo estricto, reglas escritas sobre esos mismos KID y Nova 2 Lite sin modo estricto"
+       }
+      },
+      {
+       "src": "/img/p/fund-kid-pipeline/buscador.webp",
+       "w": 1440,
+       "h": 900,
+       "caption": {
+        "en": "Natural-language search: Bedrock turns the question into filters and the API applies them",
+        "es": "El buscador en lenguaje natural: Bedrock convierte la pregunta en filtros y la API los aplica"
+       }
+      },
+      {
+       "src": "/img/p/fund-kid-pipeline/capturas.webp",
+       "w": 1600,
+       "h": 432,
+       "caption": {
+        "en": "Three captures on the same day: 49 KIDs downloaded, then the 19 missing Bestinver classes, then 68 “not modified” answers and nothing downloaded",
+        "es": "Tres capturas el mismo día: 49 KID descargados, después las 19 clases de Bestinver que faltaban y por último 68 respuestas «sin cambios» sin descargar nada"
+       }
+      }
+     ],
+     "say": {
+      "en": "The cloud module's assignment, built end to end on AWS. A weekly batch downloads the key information documents (KIDs) of Bestinver, Cobas and Azvalor, stores them in S3, extracts their ten fields with Bedrock in strict tool mode and loads them into Aurora without duplicates; a FastAPI on Lambda and a Streamlit app that runs in the browser serve them. Every figure comes with the KID sentence it was read from: 170 of 170 fields right on 17 hand-checked KIDs. All of it was Terraform, deployed from GitHub Actions, for about $1–2 a month. Team of 3.",
+      "es": "La práctica del módulo de cloud, hecha de punta a punta en AWS. Un lote semanal descarga los documentos de datos fundamentales (KID) de Bestinver, Cobas y Azvalor, los guarda en S3, extrae sus diez campos con Bedrock en modo estricto y los carga en Aurora sin duplicados; una API FastAPI en Lambda y una aplicación Streamlit que corre en el navegador los sirven. Cada dato trae la frase del KID de la que sale: 170 de 170 campos correctos en 17 KID revisados a mano. Todo estaba en Terraform, desplegado desde GitHub Actions, por unos 1–2 $ al mes. Equipo de 3."
+     },
+     "how": null,
+     "links": [
+      {
+       "href": "https://github.com/Romequinco/fund-kid-pipeline-aws",
+       "label": {
+        "en": "Code on GitHub",
+        "es": "Código en GitHub"
+       }
+      },
+      {
+       "href": "https://github.com/Romequinco/fund-kid-pipeline-aws/blob/main/results/presentacion/presentacion.pdf",
+       "label": {
+        "en": "Slides (PDF)",
+        "es": "Presentación (PDF)"
+       }
+      }
+     ],
+     "slug": "fund-kid-pipeline",
+     "origin": "master"
+    },
+    {
+     "name": {
       "en": "Fair credit",
       "es": "Crédito justo"
      },
