@@ -5,3 +5,6 @@ Disallow: /cv-oscar-romero-quincoces-en.pdf
 Disallow: /cv-oscar-romero-quincoces-es.pdf
 
 Sitemap: https://romequinco.github.io/sitemap-index.xml
+
+# Client mockups (bocetos), not part of the site
+Disallow: /bocetos/

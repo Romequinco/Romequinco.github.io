@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eurocode Market · Comercio mayorista e intermediación comercial · Zamora</title>
+<meta name="description" content="Boceto de web para Eurocode Market S.L. elaborado por Triarii Consulting. Contenido de ejemplo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239B1C24'/%3E%3Crect x='20' y='0' width='5' height='32' fill='%231F4D3A'/%3E%3Ctext x='6' y='23' font-family='Arial' font-weight='700' font-size='18' fill='white'%3Ee%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..800&family=Funnel+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FBFBF9; --paper-2:#F1F0EC; --ink:#15171A; --ink-2:#3A3D42; --muted:#5E626A; --line:#E2E1DC;
+  --red:#9B1C24; --red-dk:#7C141B; --red-tint:#F6E9E9; --green:#1F4D3A; --green-tint:#E6EFEA;
+  --display:"Funnel Display", system-ui, sans-serif; --body:"Funnel Sans", system-ui, sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1); --r:10px; --wrap:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
+h1,h2,h3,h4{font-family:var(--display);font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Demo ribbon */
+.demo{background:var(--ink);color:#d9dadd;font-size:13.5px;line-height:1.4;text-align:center;padding:8px 16px}
+.demo strong{color:#fff;font-weight:600}
+.demo a{color:#fff}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:40;background:rgba(251,251,249,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:32px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.03em}
+.logo span{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.02em;margin-top:-3px}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-size:15.5px;color:var(--ink-2);padding:6px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font-weight:600;font-size:16px;border-radius:999px;padding:14px 24px;transition:background .2s,color .2s,box-shadow .2s}
+.btn svg{transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dk)}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:#000}
+.btn-ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-sm{padding:10px 18px;font-size:15px}
+.cartbtn{position:relative;display:inline-flex;align-items:center;gap:8px;background:none;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;font-weight:600;font-size:15px}
+.cartbtn:hover{border-color:var(--ink)}
+.cartbtn .count{min-width:22px;height:22px;border-radius:11px;background:var(--red);color:#fff;font-size:12.5px;display:grid;place-items:center;padding:0 6px}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+
+/* Hero */
+.hero{position:relative;color:#fff;min-height:min(88vh,820px);display:flex;align-items:flex-end;overflow:hidden;background:#1b1d20}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,15,17,.86) 0%,rgba(14,15,17,.62) 45%,rgba(14,15,17,.15) 100%),linear-gradient(0deg,rgba(14,15,17,.7),transparent 45%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:64px;padding-top:120px}
+.hero h1{font-size:clamp(40px,5.4vw,78px);font-weight:650;max-width:16ch;letter-spacing:-.035em}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);max-width:58ch;margin-top:22px;color:#e6e7ea;line-height:1.55}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid rgba(255,255,255,.25)}
+.proof div{padding:20px 24px 0 0}
+.proof b{display:block;font-family:var(--display);font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.proof span{font-size:15px;color:#c9cbd0}
+
+/* Section scaffolding */
+section{scroll-margin-top:80px}
+.sec{padding:120px 0}
+.sec-head{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
+.sec-head h2{font-size:clamp(34px,4.2vw,56px)}
+.sec-head p{color:var(--muted);font-size:18px;max-width:52ch}
+
+/* Sectores (signature interactive list) */
+.sectors{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:stretch}
+.sec-visual{position:relative;border-radius:var(--r);overflow:hidden;min-height:560px;background:var(--paper-2)}
+.sec-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .6s var(--ease),transform 1.2s var(--ease)}
+.sec-visual img.on{opacity:1;transform:scale(1)}
+.sec-visual figcaption{position:absolute;left:20px;bottom:20px;background:var(--paper);color:var(--ink);font-size:14px;padding:8px 14px;border-radius:999px;z-index:2}
+.sec-list{list-style:none;border-top:1px solid var(--line)}
+.sec-list li{border-bottom:1px solid var(--line)}
+.sec-list button{all:unset;cursor:pointer;display:block;width:100%;padding:26px 0;box-sizing:border-box}
+.sec-list button:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.sec-list h3{font-size:clamp(24px,2.4vw,32px);font-weight:550;display:flex;justify-content:space-between;align-items:center;gap:16px;transition:color .2s}
+.sec-list h3 small{font-family:var(--body);font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0}
+.sec-list .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.sec-list .more>div{overflow:hidden}
+.sec-list .more p{color:var(--ink-2);padding-top:12px;max-width:54ch}
+.sec-list .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.sec-list .tags span{font-size:14px;background:var(--paper-2);border-radius:6px;padding:4px 10px;color:var(--ink-2)}
+.sec-list li.on h3{color:var(--red)}
+.sec-list li.on .more{grid-template-rows:1fr}
+
+/* Catálogo */
+.cat{background:var(--paper-2)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;align-items:center}
+.filters button{border:1.5px solid #cfcdc6;background:transparent;border-radius:999px;padding:9px 18px;cursor:pointer;font-weight:500;font-size:15.5px;transition:all .2s}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.filters .search{margin-left:auto;position:relative}
+.filters input{border:1.5px solid #cfcdc6;background:var(--paper);border-radius:999px;padding:10px 18px 10px 40px;width:260px;font-size:15.5px}
+.filters .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.prod{background:var(--paper);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.prod .ph{aspect-ratio:4/3;overflow:hidden;background:#e7e5df;position:relative}
+.prod .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.prod:hover .ph img{transform:scale(1.04)}
+.prod .badge{position:absolute;top:12px;left:12px;background:var(--paper);font-size:13px;font-weight:600;border-radius:6px;padding:4px 10px}
+.prod .badge.g{background:var(--green);color:#fff}
+.prod .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod h3{font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.prod .meta{font-size:14.5px;color:var(--muted)}
+.prod .row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:auto;padding-top:14px}
+.prod .price b{font-family:var(--display);font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+.prod .price small{display:block;font-size:13px;color:var(--muted)}
+.add{border:0;background:var(--ink);color:#fff;border-radius:999px;padding:10px 16px;font-weight:600;font-size:14.5px;cursor:pointer;display:inline-flex;gap:8px;align-items:center;transition:background .2s}
+.add:hover{background:var(--red)}
+.add.done{background:var(--green)}
+.cat-note{margin-top:28px;color:var(--muted);font-size:15px}
+
+/* Proceso (committed red section) */
+.proc{background:var(--red);color:#fff}
+.proc .sec-head p{color:#f3d9da}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.step{padding:28px 28px 8px 0;border-top:1.5px solid rgba(255,255,255,.35);margin-right:28px}
+.step .n{font-family:var(--display);font-size:15px;font-weight:600;color:#f3c9cb;font-variant-numeric:tabular-nums}
+.step h3{font-size:24px;margin:10px 0 10px;font-weight:600}
+.step p{color:#f6e3e4;font-size:16px}
+
+/* Dos públicos */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.aud{border-radius:var(--r);padding:44px;display:flex;flex-direction:column;gap:18px;min-height:420px}
+.aud.buy{background:var(--ink);color:#fff}
+.aud.sell{background:var(--green-tint);color:var(--ink)}
+.aud h3{font-size:clamp(28px,3vw,40px)}
+.aud ul{list-style:none;display:grid;gap:10px;margin-top:4px}
+.aud li{display:flex;gap:12px;align-items:flex-start}
+.aud li svg{flex:none;margin-top:5px}
+.aud .btn{margin-top:auto;align-self:flex-start}
+.aud.buy li{color:#dcdde0}
+
+/* Origen Zamora */
+.origin{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.origin .pics{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:250px 250px;gap:14px}
+.origin .pics img{border-radius:var(--r);width:100%;height:100%;object-fit:cover}
+.origin .pics img:first-child{grid-row:span 2;object-position:center 30%}
+@media (max-width:640px){.origin .pics{grid-template-rows:170px 170px}}
+.origin h2{font-size:clamp(32px,3.8vw,50px)}
+.origin p{color:var(--ink-2);margin-top:18px;max-width:52ch}
+.origin dl{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+.origin dt{font-family:var(--display);font-size:30px;font-weight:600;font-variant-numeric:tabular-nums}
+.origin dd{font-size:15px;color:var(--muted)}
+
+/* Testimonios */
+.quotes{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:22px}
+.q{background:var(--paper-2);border-radius:var(--r);padding:32px;display:flex;flex-direction:column;gap:22px}
+.q:first-child{background:var(--green);color:#fff}
+.q blockquote{font-size:18px;line-height:1.55}
+.q:first-child blockquote{font-family:var(--display);font-size:clamp(22px,2.1vw,28px);line-height:1.3;letter-spacing:-.01em}
+.q footer{display:flex;gap:12px;align-items:center;margin-top:auto;font-size:15px}
+.q .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--paper);color:var(--ink);flex:none}
+.q:first-child .av{background:#fff;color:var(--green)}
+.q footer span{display:block;color:var(--muted);font-size:14px}
+.q:first-child footer span{color:#cfe0d7}
+.ex{font-size:13px;color:var(--muted);margin-top:16px}
+
+/* Logos clientes ejemplo */
+.clients{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center;justify-content:space-between;padding:40px 0 0;margin-top:56px;border-top:1px solid var(--line)}
+.clients span{font-family:var(--display);font-weight:600;font-size:20px;color:#8a8d93;letter-spacing:-.01em}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:1fr 1.5fr;gap:64px}
+.faq h2{font-size:clamp(32px,3.8vw,50px)}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:600;font-size:19px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .25s var(--ease)}
+details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+details p{padding:0 0 22px;color:var(--ink-2);max-width:62ch}
+
+/* Contacto */
+.contact{background:var(--ink);color:#fff}
+.contact .grid2{display:grid;grid-template-columns:1fr 1.25fr;gap:72px}
+.contact h2{font-size:clamp(34px,4.2vw,56px)}
+.contact .info p{color:#c9cbd0;margin-top:18px;max-width:44ch}
+.contact .info ul{list-style:none;margin-top:36px;display:grid;gap:18px}
+.contact .info li{display:flex;gap:14px;align-items:flex-start;color:#e6e7ea}
+.contact .info li small{display:block;color:#9a9da3;font-size:14px}
+form.f{background:var(--paper);color:var(--ink);border-radius:14px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.f .full{grid-column:1/-1}
+.f label{display:block;font-size:14.5px;font-weight:600;margin-bottom:6px}
+.f input,.f select,.f textarea{width:100%;border:1.5px solid #d6d4ce;border-radius:8px;padding:12px 14px;background:#fff;font-size:16px;transition:border-color .2s}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--red)}
+.f textarea{min-height:120px;resize:vertical}
+.f .seg{display:flex;gap:8px}
+.f .seg label{flex:1;margin:0;cursor:pointer;position:relative}
+.f .seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0}
+.f .seg span{display:block;text-align:center;border:1.5px solid #d6d4ce;border-radius:8px;padding:11px;font-weight:500}
+.f .seg input:checked+span{border-color:var(--ink);background:var(--ink);color:#fff}
+.f .seg input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
+.f .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;color:var(--ink-2)}
+.f .chk input{width:18px;height:18px;margin-top:3px;flex:none;accent-color:var(--red)}
+.f .err{color:var(--red);font-size:13.5px;margin-top:4px;display:none}
+.f .invalid input,.f .invalid textarea{border-color:var(--red)}
+.f .invalid .err{display:block}
+.f .ok{grid-column:1/-1;display:none;background:var(--green-tint);color:var(--green);border-radius:10px;padding:18px 20px;font-weight:500}
+.f.sent .ok{display:block}
+
+/* Footer */
+.ftr{background:#0E0F11;color:#a9acb2;padding:64px 0 40px;font-size:15px}
+.ftr .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.ftr h4{font-family:var(--body);color:#fff;font-size:15px;font-weight:600;margin-bottom:14px;letter-spacing:0}
+.ftr ul{list-style:none;display:grid;gap:8px}
+.ftr a{text-decoration:none}.ftr a:hover{color:#fff;text-decoration:underline}
+.ftr button.lnk{background:none;border:0;color:inherit;cursor:pointer;padding:0;font-size:15px}
+.ftr button.lnk:hover{color:#fff;text-decoration:underline}
+.ftr .legal{margin-top:48px;padding-top:24px;border-top:1px solid #26282c;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px}
+.ftr .mock{color:#e0b9bb}
+
+/* Drawer (solicitud de pedido) */
+.scrim{position:fixed;inset:0;background:rgba(10,11,13,.5);opacity:0;pointer-events:none;transition:opacity .3s;z-index:60}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--paper);z-index:61;transform:translateX(100%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s;display:flex;flex-direction:column}
+.drawer.on{transform:none;visibility:visible;transition:transform .45s var(--ease)}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.drawer header h3{font-size:22px}
+.x{background:none;border:0;cursor:pointer;padding:6px;border-radius:6px}
+.x:hover{background:var(--paper-2)}
+.lines{flex:1;overflow:auto;padding:8px 24px}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.line h4{font-family:var(--body);font-size:15.5px;font-weight:600;letter-spacing:0;line-height:1.3}
+.line small{color:var(--muted);font-size:13.5px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px}
+.qty button{background:none;border:0;cursor:pointer;width:30px;height:30px;font-size:18px;line-height:1}
+.qty span{min-width:38px;text-align:center;font-variant-numeric:tabular-nums;font-size:15px}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+.drawer footer{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:12px}
+.tot{display:flex;justify-content:space-between;font-size:15px;color:var(--ink-2)}
+.tot b{font-family:var(--display);font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums}
+.drawer .note{font-size:13px;color:var(--muted)}
+.drawer .done{padding:40px 24px;text-align:center;display:none}
+.drawer.sent .done{display:block}.drawer.sent .lines,.drawer.sent footer{display:none}
+.done .tick{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;margin:0 auto 18px}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:all .35s var(--ease);z-index:80}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* Chatbot */
+.bot-launch{position:fixed;right:24px;bottom:24px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:14px 20px 14px 16px;font-weight:600;font-size:15.5px;cursor:pointer;box-shadow:0 10px 30px rgba(155,28,36,.35)}
+.bot-launch:hover{background:var(--red-dk)}
+.bot{position:fixed;right:24px;bottom:24px;z-index:71;width:min(390px,calc(100% - 32px));height:min(600px,calc(100vh - 48px));background:var(--paper);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;transform:translateY(16px) scale(.98);opacity:0;visibility:hidden;pointer-events:none;transition:all .35s var(--ease)}
+.bot.on{transform:none;opacity:1;visibility:visible;pointer-events:auto}
+.bot header{background:var(--ink);color:#fff;padding:16px 18px;display:flex;align-items:center;gap:12px}
+.bot header .av{width:38px;height:38px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
+.bot header b{display:block;font-size:15.5px}
+.bot header small{color:#b8bbc1;font-size:13px;display:flex;align-items:center;gap:6px}
+.bot header small i{width:8px;height:8px;border-radius:50%;background:#4cc38a;display:inline-block}
+.bot header .x{margin-left:auto;color:#fff}
+.bot header .x:hover{background:rgba(255,255,255,.1)}
+.msgs{flex:1;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:10px;background:var(--paper-2)}
+.m{max-width:86%;padding:11px 14px;border-radius:14px;font-size:15px;line-height:1.45;white-space:pre-line}
+.m.b{background:#fff;border-bottom-left-radius:4px;align-self:flex-start}
+.m.u{background:var(--ink);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-self:flex-start}
+.chips button{background:#fff;border:1.5px solid var(--red);color:var(--red);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600;cursor:pointer}
+.chips button:hover{background:var(--red);color:#fff}
+.typing{align-self:flex-start;background:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:4px}
+.typing i{width:6px;height:6px;border-radius:50%;background:#9a9da3;animation:t 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes t{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.bot form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff}
+.bot form input{flex:1;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-size:15px}
+.bot form input:focus{outline:none;border-color:var(--red)}
+.bot form button{background:var(--red);color:#fff;border:0;border-radius:50%;width:42px;height:42px;cursor:pointer;display:grid;place-items:center;flex:none}
+.bot .disc{font-size:12px;color:var(--muted);text-align:center;padding:6px 12px 10px;background:#fff}
+
+/* Modal legal / cookies */
+.modal{position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:20px;background:rgba(10,11,13,.55)}
+.modal.on{display:grid}
+.modal .box{background:var(--paper);border-radius:14px;max-width:640px;width:100%;max-height:80vh;overflow:auto;padding:32px}
+.modal h3{font-size:26px;margin-bottom:14px}
+.modal p{color:var(--ink-2);margin-bottom:12px;font-size:16px}
+.cookies{position:fixed;left:24px;bottom:24px;z-index:65;max-width:420px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 16px 40px rgba(0,0,0,.14);font-size:14.5px;color:var(--ink-2);display:none}
+.cookies.on{display:block}
+.cookies .row{display:flex;gap:10px;margin-top:14px}
+
+/* Reveal (content visible by default; JS adds class only if motion OK) */
+.js-motion .rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js-motion .rv.in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+  .nav{display:none}
+  .burger{display:block;margin-left:auto}
+  .hdr .cta-h{display:none}
+  .nav.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 28px 20px}
+  .nav.open a{padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .sec-head,.sectors,.origin,.faq,.contact .grid2,.duo{grid-template-columns:1fr}
+  .sec-head{gap:18px}
+  .sec-visual{min-height:360px}
+  .grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:24px}
+  .quotes{grid-template-columns:1fr}
+  .ftr .cols{grid-template-columns:1fr 1fr}
+  .proof{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 22px}
+  .sec{padding:84px 0}
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .step{margin-right:0}
+  form.f{grid-template-columns:1fr;padding:24px}
+  .aud{padding:30px;min-height:0}
+  .filters .search{margin-left:0;width:100%}
+  .filters input{width:100%}
+  .ftr .cols{grid-template-columns:1fr}
+  .bot-launch span{display:none}
+  .bot-launch{padding:16px}
+  .hdr .cartbtn .lbl{display:none}
+  .hero .wrap{padding-bottom:40px}
+  .hero::after{background:linear-gradient(0deg,rgba(14,15,17,.9) 0%,rgba(14,15,17,.72) 60%,rgba(14,15,17,.55) 100%)}
+  .cookies{left:12px;right:12px;bottom:12px;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<div class="demo" role="note"><strong>Boceto de propuesta</strong> elaborado por <a href="https://triariiconsulting.es" target="_blank" rel="noopener">Triarii Consulting</a> para Eurocode Market S.L. · Productos, precios, clientes y cifras son de ejemplo.</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Eurocode Market, inicio">
+      <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="8" fill="#9B1C24"/><rect x="24" width="6" height="38" fill="#1F4D3A"/><path d="M8 19.5c0-4.4 3-7.5 7.2-7.5 4.1 0 6.6 2.9 6.6 7v1.2H11.6c.3 2.3 1.9 3.7 4.1 3.7 1.6 0 2.8-.7 3.4-1.9l2.6 1.4c-1.1 2.1-3.3 3.4-6.1 3.4C11.1 27 8 24 8 19.5Zm10.4-1.8c-.3-1.9-1.5-3-3.2-3-1.8 0-3.1 1.1-3.5 3h6.7Z" fill="#fff"/></svg>
+      <div><b>eurocode</b><span>market · Zamora</span></div>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#sectores">Sectores</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como">Cómo trabajamos</a>
+      <a href="#origen">Origen Zamora</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="cartbtn" id="openCart" aria-label="Abrir solicitud de pedido">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h11l-1.5 9h-10z"/><path d="M3 3h3l3 14h10"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="18" cy="20.5" r="1.2"/></svg>
+      <span class="lbl">Mi pedido</span><span class="count num" id="cartCount">0</span>
+    </button>
+    <a class="btn btn-red btn-sm cta-h" href="#contacto">Abrir cuenta mayorista</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Presentación">
+  <img src="img/hero-puerto.webp" alt="Buque portacontenedores cargado en un puerto europeo" fetchpriority="high">
+  <div class="wrap">
+    <h1>Compramos donde se fabrica. Entregamos donde se vende.</h1>
+    <p class="lead">Intermediación comercial y venta al por mayor de textil, calzado, piel y alimentación para tiendas, cadenas y distribuidores de España y Portugal. Un solo proveedor, condiciones claras y entrega en 48–72 horas.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="#catalogo">Ver catálogo mayorista <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="btn btn-ghost" data-open-bot>Hacer un pedido por chat</button>
+    </div>
+    <div class="proof">
+      <div><b class="num" data-count="180">+180</b><span>fabricantes europeos</span></div>
+      <div><b class="num" data-count="1400">1.400</b><span>referencias activas</span></div>
+      <div><b class="num">48–72 h</b><span>entrega en península</span></div>
+      <div><b class="num">300 €</b><span>pedido mínimo</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sectores">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Cuatro líneas de producto, un mismo interlocutor.</h2>
+      <p>Seleccionamos fabricantes, negociamos volumen y gestionamos la logística. Usted compra con una sola factura y un agente que conoce su tienda.</p>
+    </div>
+    <div class="sectors">
+      <figure class="sec-visual rv" aria-hidden="true">
+        <img src="img/textil.webp" alt="" class="on" data-i="0">
+        <img src="img/calzado.webp" alt="" data-i="1">
+        <img src="img/queso.webp" alt="" data-i="2">
+        <img src="img/almacen.webp" alt="" data-i="3">
+        <figcaption id="secCap">Textil y prendas de vestir</figcaption>
+      </figure>
+      <ul class="sec-list" id="secList">
+        <li class="on"><button aria-expanded="true" data-i="0" data-cap="Textil y prendas de vestir"><h3>Textil y moda <small>420 ref.</small></h3><div class="more"><div><p>Básicos de algodón, punto, prendas técnicas y textil hogar de talleres de Portugal, Italia y la propia península. Etiquetado con su marca desde 300 unidades.</p><div class="tags"><span>Algodón orgánico</span><span>Punto y lana</span><span>Marca blanca</span><span>Textil hogar</span></div></div></div></button></li>
+        <li><button aria-expanded="false" data-i="1" data-cap="Calzado y marroquinería"><h3>Calzado, piel y marroquinería <small>310 ref.</small></h3><div class="more"><div><p>Calzado de Elche y norte de Portugal, marroquinería de Ubrique y complementos en piel. Series por tallas a medida de su tienda, sin obligarle a comprar curvas completas.</p><div class="tags"><span>Series por talla</span><span>Piel curtida vegetal</span><span>Complementos</span></div></div></div></button></li>
+        <li><button aria-expanded="false" data-i="2" data-cap="Alimentación y bebidas"><h3>Alimentación y bebidas <small>520 ref.</small></h3><div class="more"><div><p>Productos con figura de calidad de Zamora y Castilla y León: quesos, vinos, legumbres y conservas. Para tiendas gourmet, hostelería y exportación, con trazabilidad por lote.</p><div class="tags"><span>Queso zamorano</span><span>Vinos de Toro</span><span>Legumbres</span><span>Conservas</span></div></div></div></button></li>
+        <li><button aria-expanded="false" data-i="3" data-cap="Almacén y logística propia"><h3>Mayorista general y logística <small>150 ref.</small></h3><div class="more"><div><p>Menaje, consumibles y producto de temporada para cadenas y comercios. Almacenamos, preparamos pedidos mixtos y entregamos en una sola expedición.</p><div class="tags"><span>Pedidos mixtos</span><span>Cross-docking</span><span>Reposición programada</span></div></div></div></button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec cat" id="catalogo">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Catálogo mayorista</h2>
+      <p>Precio por unidad sin IVA y pedido mínimo por referencia. Añada productos a su solicitud y un agente le confirma stock y plazo en menos de 24 horas.</p>
+    </div>
+    <div class="filters" role="toolbar" aria-label="Filtrar catálogo">
+      <button aria-pressed="true" data-f="all">Todo</button>
+      <button aria-pressed="false" data-f="textil">Textil</button>
+      <button aria-pressed="false" data-f="piel">Calzado y piel</button>
+      <button aria-pressed="false" data-f="alim">Alimentación</button>
+      <div class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="sr" for="q">Buscar en el catálogo</label>
+        <input id="q" type="search" placeholder="Buscar producto u origen">
+      </div>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="cat-note">¿Busca algo que no aparece? Trabajamos bajo pedido con más de 180 fabricantes. <a href="#contacto">Cuéntenos qué necesita</a>.</p>
+  </div>
+</section>
+
+<section class="sec proc" id="como">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>De la solicitud a su almacén en cuatro pasos.</h2>
+      <p>Sin plataformas complicadas: usted nos dice qué necesita y nosotros nos ocupamos del resto.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="n">Paso 1</span><h3>Solicitud</h3><p>Desde el catálogo, por chat o por teléfono. Indique referencias, cantidades y fecha deseada.</p></div>
+      <div class="step rv"><span class="n">Paso 2</span><h3>Oferta en 24 h</h3><p>Confirmamos stock, precio cerrado por volumen y plazo. Sin sorpresas en la factura.</p></div>
+      <div class="step rv"><span class="n">Paso 3</span><h3>Control y consolidación</h3><p>Revisamos calidad en origen y agrupamos proveedores en un único envío.</p></div>
+      <div class="step rv"><span class="n">Paso 4</span><h3>Entrega y seguimiento</h3><p>Entrega en 48–72 h en península, con número de seguimiento y pago a 30 días para clientes habituales.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="publicos">
+  <div class="wrap duo">
+    <div class="aud buy rv">
+      <h3>Si tiene una tienda o una cadena</h3>
+      <p>Compre a precio de fábrica sin tener que negociar con veinte proveedores distintos.</p>
+      <ul>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Pedidos mixtos desde 300 € entre todas las líneas</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Pago a 30 días a partir del segundo pedido</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un agente asignado que conoce su surtido</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Devoluciones de producto defectuoso sin coste</li>
+      </ul>
+      <a class="btn btn-red" href="#contacto" data-type="comprador">Abrir cuenta de comprador</a>
+    </div>
+    <div class="aud sell rv">
+      <h3>Si fabrica o produce</h3>
+      <p>Llegue a cientos de comercios de España y Portugal sin montar una red comercial propia.</p>
+      <ul>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4D3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Comisión solo sobre ventas cerradas</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4D3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Presentamos su producto a compradores profesionales</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4D3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Cobro garantizado a 15 días de la entrega</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4D3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Informe mensual de ventas por punto de venta</li>
+      </ul>
+      <a class="btn btn-ink" href="#contacto" data-type="fabricante">Quiero vender con Eurocode</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="origen" style="padding-top:40px">
+  <div class="wrap origin">
+    <div class="pics rv">
+      <img src="img/vino.webp" alt="Copa de vino tinto ante un viñedo">
+      <img src="img/queso.webp" alt="Piezas de queso curado">
+      <img src="img/puerto-aereo.webp" alt="Vista aérea de una terminal de contenedores">
+    </div>
+    <div class="rv">
+      <h2>Con base en Zamora, a medio camino entre Madrid y Oporto.</h2>
+      <p>Zamora nos sitúa en el eje que une el centro peninsular con el norte de Portugal, donde se concentra buena parte del textil y el calzado ibérico. Y nos da acceso directo a algunos de los mejores productores agroalimentarios de Castilla y León.</p>
+      <p>Esa posición nos permite consolidar mercancía de ambos países y entregar en cualquier punto de la península en dos o tres días.</p>
+      <dl>
+        <div><dt class="num">1 h 15</dt><dd>a la frontera portuguesa por la N-122</dd></div>
+        <div><dt class="num">2 h 45</dt><dd>a Madrid por la A-6</dd></div>
+        <div><dt class="num">1.200 m²</dt><dd>de almacén para consolidar pedidos</dd></div>
+        <div><dt class="num">2022</dt><dd>año de constitución de la sociedad</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:40px" aria-labelledby="t-quotes">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2 id="t-quotes">Lo que dicen quienes ya compran con nosotros</h2>
+      <p>Comercios y distribuidores que han reducido proveedores y plazos.</p>
+    </div>
+    <div class="quotes">
+      <figure class="q rv"><blockquote>“Pasamos de gestionar once proveedores a uno. Ahora hacemos la reposición de temporada en una tarde y el pedido llega en tres días.”</blockquote><footer><span class="av">LM</span><div>Lucía M.<span>Boutique de moda, Salamanca</span></div></footer></figure>
+      <figure class="q rv"><blockquote>“Nos encontraron un fabricante de calzado en Portugal que no conocíamos. Mejor margen y series a nuestra medida.”</blockquote><footer><span class="av">JR</span><div>Javier R.<span>Cadena de zapaterías, Valladolid</span></div></footer></figure>
+      <figure class="q rv"><blockquote>“Nuestro queso está ahora en tiendas gourmet de Madrid y Lisboa. Ellos se encargan de todo.”</blockquote><footer><span class="av">AP</span><div>Ana P.<span>Quesería artesana, Zamora</span></div></footer></figure>
+    </div>
+    <p class="ex">Testimonios ilustrativos para el boceto. En la web definitiva se sustituyen por opiniones reales con autorización.</p>
+    <div class="clients" aria-label="Clientes de ejemplo">
+      <span>Moda Duero</span><span>Calzados Ribera</span><span>Gourmet Atlántico</span><span>Textil Esla</span><span>Bodega del Valle</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:40px" id="faq">
+  <div class="wrap faq">
+    <div class="rv"><h2>Preguntas frecuentes</h2><p style="color:var(--muted);margin-top:16px;max-width:40ch">¿No encuentra la respuesta? Pregunte al asistente de pedidos, responde al momento.</p></div>
+    <div class="rv">
+      <details><summary>¿Cuál es el pedido mínimo?</summary><p>300 € sin IVA por pedido, combinando cualquier línea de producto. Cada referencia tiene además un mínimo por unidades que verá en el catálogo.</p></details>
+      <details><summary>¿Venden a particulares?</summary><p>No. Trabajamos solo con empresas y autónomos con actividad comercial. Para abrir cuenta necesitamos su NIF y el nombre comercial de su negocio.</p></details>
+      <details><summary>¿Cuánto tardan en entregar?</summary><p>48–72 horas en península para producto en stock. Para producto bajo pedido le confirmamos el plazo en la oferta, normalmente entre 2 y 4 semanas.</p></details>
+      <details><summary>¿Qué formas de pago aceptan?</summary><p>Transferencia, tarjeta y, a partir del segundo pedido, pago a 30 días mediante domiciliación.</p></details>
+      <details><summary>¿Pueden fabricar con mi marca?</summary><p>Sí, en textil y marroquinería desde 300 unidades por modelo. Le acompañamos en el diseño de etiquetas y embalaje.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contacto">
+  <div class="wrap grid2">
+    <div class="info rv">
+      <h2>Hablemos de su próximo pedido.</h2>
+      <p>Le respondemos en menos de 24 horas laborables. Si lo prefiere, llámenos o escriba al asistente.</p>
+      <ul>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div>Calle Peña Trevinca, 23 · 49032 Zamora<small>Visitas al almacén con cita previa</small></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><span class="num">+34 980 000 000</span><small>Lunes a viernes, 8:30–18:00 (número de ejemplo)</small></div></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div>pedidos@eurocodemarket.es<small>Dirección de ejemplo</small></div></li>
+      </ul>
+    </div>
+    <form class="f rv" id="form" novalidate>
+      <div><label for="f-n">Nombre y apellidos</label><input id="f-n" name="n" autocomplete="name" required><div class="err">Indique su nombre.</div></div>
+      <div><label for="f-c">Empresa</label><input id="f-c" name="c" autocomplete="organization" required><div class="err">Indique el nombre de su empresa.</div></div>
+      <div><label for="f-e">Correo electrónico</label><input id="f-e" name="e" type="email" autocomplete="email" required><div class="err">Escriba un correo válido.</div></div>
+      <div><label for="f-t">Teléfono <span style="font-weight:400;color:var(--muted)">(opcional)</span></label><input id="f-t" name="t" type="tel" autocomplete="tel"></div>
+      <fieldset class="full" style="border:0"><legend style="font-size:14.5px;font-weight:600;margin-bottom:6px">Soy</legend>
+        <div class="seg">
+          <label><input type="radio" name="tipo" value="comprador" checked><span>Comprador / tienda</span></label>
+          <label><input type="radio" name="tipo" value="fabricante"><span>Fabricante / productor</span></label>
+        </div>
+      </fieldset>
+      <div class="full"><label for="f-m">¿Qué necesita?</label><textarea id="f-m" name="m" required placeholder="Ej.: 200 camisetas de algodón en 4 colores para marzo"></textarea><div class="err">Cuéntenos brevemente qué necesita.</div></div>
+      <div class="full"><label class="chk"><input type="checkbox" id="f-ok" required><span>He leído y acepto la <a href="#" data-legal="priv">política de privacidad</a>.</span></label><div class="err">Debe aceptar la política de privacidad.</div></div>
+      <div class="full"><button class="btn btn-red" type="submit">Enviar solicitud <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      <div class="ok" role="status">Gracias. Hemos recibido su solicitud y un agente le escribirá en menos de 24 horas. (Envío simulado: en la web real llegará a su correo y CRM.)</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><svg width="34" height="34" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="8" fill="#9B1C24"/><rect x="24" width="6" height="38" fill="#1F4D3A"/><path d="M8 19.5c0-4.4 3-7.5 7.2-7.5 4.1 0 6.6 2.9 6.6 7v1.2H11.6c.3 2.3 1.9 3.7 4.1 3.7 1.6 0 2.8-.7 3.4-1.9l2.6 1.4c-1.1 2.1-3.3 3.4-6.1 3.4C11.1 27 8 24 8 19.5Zm10.4-1.8c-.3-1.9-1.5-3-3.2-3-1.8 0-3.1 1.1-3.5 3h6.7Z" fill="#fff"/></svg><div><b>eurocode</b><span style="color:#8d9096">market · Zamora</span></div></a>
+        <p style="margin-top:16px;max-width:34ch">Intermediación comercial y comercio al por mayor de textil, calzado, piel y alimentación.</p>
+      </div>
+      <div><h4>Catálogo</h4><ul><li><a href="#catalogo" data-filter="textil">Textil y moda</a></li><li><a href="#catalogo" data-filter="piel">Calzado y piel</a></li><li><a href="#catalogo" data-filter="alim">Alimentación</a></li><li><a href="#sectores">Mayorista general</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="#como">Cómo trabajamos</a></li><li><a href="#origen">Origen Zamora</a></li><li><a href="#faq">Preguntas frecuentes</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><button class="lnk" data-legal="aviso">Aviso legal</button></li><li><button class="lnk" data-legal="priv">Privacidad</button></li><li><button class="lnk" data-legal="cookies">Cookies</button></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Eurocode Market S.L. · NIF B10794667 · C/ Peña Trevinca 23, 49032 Zamora</span>
+      <span class="mock">Boceto de propuesta · Diseño y desarrollo: Triarii Consulting · Contenido de ejemplo</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Solicitud de pedido -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Solicitud de pedido" aria-hidden="true">
+  <header><h3>Su solicitud de pedido</h3><button class="x" id="closeCart" aria-label="Cerrar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <div class="lines" id="lines"></div>
+  <footer>
+    <div class="tot"><span>Total estimado sin IVA</span><b id="total">0,00 €</b></div>
+    <div class="note" id="minNote">Pedido mínimo 300 €.</div>
+    <button class="btn btn-red" id="sendOrder">Enviar solicitud a un agente</button>
+    <div class="note">No se realiza ningún cobro. Le confirmamos stock, precio y plazo en menos de 24 horas.</div>
+  </footer>
+  <div class="done" role="status">
+    <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
+    <h3 style="font-size:24px">Solicitud enviada</h3>
+    <p style="color:var(--muted);margin-top:8px">Referencia <b class="num" id="ref"></b>. Un agente le escribirá hoy mismo.<br><small>(Simulación del boceto)</small></p>
+    <button class="btn btn-ink" id="newOrder" style="margin-top:20px">Hacer otra solicitud</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Chatbot -->
+<button class="bot-launch" id="botLaunch" data-open-bot aria-label="Abrir asistente de pedidos">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+  <span>Asistente de pedidos</span>
+</button>
+<section class="bot" id="bot" aria-label="Asistente de pedidos" aria-hidden="true">
+  <header>
+    <span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+    <div><b>Asistente Eurocode</b><small><i></i>Responde al momento · 24/7</small></div>
+    <button class="x" id="botClose" aria-label="Cerrar asistente"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <form id="botForm"><label class="sr" for="botIn">Escriba su mensaje</label><input id="botIn" autocomplete="off" placeholder="Escriba aquí, p. ej. «pedido mínimo»"><button aria-label="Enviar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+  <div class="disc">Demo del boceto. En producción se conecta a IA, catálogo y stock reales.</div>
+</section>
+
+<!-- Modal legal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="box"><h3 id="mTitle"></h3><div id="mBody"></div><button class="btn btn-ink btn-sm" id="mClose" style="margin-top:12px">Cerrar</button></div></div>
+
+<div class="cookies" id="cookies" role="dialog" aria-label="Aviso de cookies">
+  Usamos cookies técnicas y, con su permiso, de analítica para mejorar la web. <button class="lnk" data-legal="cookies" style="background:none;border:0;color:var(--red);cursor:pointer;text-decoration:underline;padding:0">Más información</button>
+  <div class="row"><button class="btn btn-ink btn-sm" data-ck="1">Aceptar</button><button class="btn btn-ghost btn-sm" data-ck="0" style="color:var(--ink)">Rechazar</button></div>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const eur=n=>{const [i,d]=n.toFixed(2).split('.');return i.replace(/\B(?=(\d{3})+(?!\d))/g,'.')+','+d+' €'};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Menú móvil */
+$('#burger').onclick=e=>{const n=$('#nav');const o=n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
+$$('#nav a').forEach(a=>a.onclick=()=>{$('#nav').classList.remove('open');$('#burger').setAttribute('aria-expanded',false)});
+
+/* Sectores */
+$$('#secList button').forEach(b=>{
+  const act=()=>{const i=b.dataset.i;
+    $$('#secList li').forEach(li=>{const on=li.contains(b);li.classList.toggle('on',on);li.querySelector('button').setAttribute('aria-expanded',on)});
+    $$('.sec-visual img').forEach(im=>im.classList.toggle('on',im.dataset.i===i));$('#secCap').textContent=b.dataset.cap};
+  b.addEventListener('click',act);b.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches)act()});
+});
+
+/* Catálogo */
+const P=[
+ {id:1,c:'textil',n:'Camiseta algodón orgánico 180 g',o:'Guimarães, Portugal',moq:50,u:'ud.',p:3.90,img:'img/textil.webp',b:'Más vendido'},
+ {id:2,c:'textil',n:'Jersey de punto lana merino',o:'Prato, Italia',moq:24,u:'ud.',p:18.50,img:'img/punto.webp'},
+ {id:3,c:'textil',n:'Sudadera felpa 320 g, marca blanca',o:'Barcelos, Portugal',moq:40,u:'ud.',p:9.80,img:'img/sudadera.webp',b:'Personalizable',g:1},
+ {id:4,c:'piel',n:'Zapato de salón estampado, tacón 9 cm',o:'Elche, España',moq:12,u:'pares',p:27.00,img:'img/calzado.webp'},
+ {id:5,c:'piel',n:'Cartera de piel vacuno con hebillas',o:'Ubrique, España',moq:6,u:'ud.',p:64.00,img:'img/piel.webp'},
+ {id:6,c:'piel',n:'Bolso de mimbre y piel natural',o:'Valencia, España',moq:10,u:'ud.',p:22.40,img:'img/bolso.webp',b:'Novedad'},
+ {id:7,c:'alim',n:'Queso zamorano curado, pieza 3 kg',o:'Zamora, España',moq:6,u:'piezas',p:48.00,img:'img/queso.webp',b:'Producto local',g:1},
+ {id:8,c:'alim',n:'Tinto Toro crianza, caja de 6',o:'Toro, Zamora',moq:10,u:'cajas',p:41.40,img:'img/vino.webp'},
+ {id:9,c:'alim',n:'Surtido hortofrutícola de temporada',o:'Castilla y León',moq:2,u:'palés',p:390.00,img:'img/fresco.webp'}
+];
+let filt='all',q='';const cart={};
+function render(){
+  const g=$('#grid');const list=P.filter(p=>(filt==='all'||p.c===filt)&&(p.n+' '+p.o).toLowerCase().includes(q));
+  g.innerHTML=list.length?list.map(p=>`<article class="prod"><div class="ph"><img src="${p.img}" alt="${p.n}" loading="lazy">${p.b?`<span class="badge${p.g?' g':''}">${p.b}</span>`:''}</div><div class="bd"><h3>${p.n}</h3><div class="meta">${p.o} · Mínimo ${p.moq} ${p.u}</div><div class="row"><div class="price"><b>${eur(p.p)}</b><small>por ${p.u==='ud.'?'unidad':p.u.replace(/s$/,'')} sin IVA</small></div><button class="add" data-id="${p.id}">${cart[p.id]?'Añadido':'Añadir'}</button></div></div></article>`).join(''):'<p style="color:var(--muted)">No hay productos con ese criterio. Pruebe con otra búsqueda o pídalo por chat.</p>';
+  $$('.add').forEach(b=>{if(cart[b.dataset.id])b.classList.add('done');b.onclick=()=>{addToCart(+b.dataset.id);b.textContent='Añadido';b.classList.add('done')}});
+}
+function setFilter(f){filt=f;$$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===f));render()}
+$$('.filters button').forEach(b=>b.onclick=()=>setFilter(b.dataset.f));
+$$('[data-filter]').forEach(a=>a.addEventListener('click',()=>setFilter(a.dataset.filter)));
+$('#q').oninput=e=>{q=e.target.value.trim().toLowerCase();render()};
+function addToCart(id,qty){const p=P.find(x=>x.id===id);cart[id]=(cart[id]||0)+(qty||p.moq);updCart();toast(`${p.n} añadido a su solicitud`)}
+function updCart(){
+  const ids=Object.keys(cart).filter(k=>cart[k]>0);let tot=0;
+  $('#cartCount').textContent=ids.length;
+  $('#lines').innerHTML=ids.length?ids.map(k=>{const p=P.find(x=>x.id==k);const s=p.p*cart[k];tot+=s;return `<div class="line"><img src="${p.img}" alt=""><div><h4>${p.n}</h4><small class="num">${eur(p.p)} × ${cart[k]} ${p.u} = ${eur(s)}</small></div><div class="qty"><button aria-label="Quitar" data-d="${k}" data-v="-1">−</button><span>${cart[k]}</span><button aria-label="Añadir" data-d="${k}" data-v="1">+</button></div></div>`}).join(''):'<p class="empty">Aún no ha añadido productos.<br>Explore el catálogo o pídalo por chat.</p>';
+  $$('.qty button').forEach(b=>b.onclick=()=>{const k=b.dataset.d,p=P.find(x=>x.id==k);const step=p.moq>=10?Math.ceil(p.moq/2):1;cart[k]=Math.max(0,cart[k]+(+b.dataset.v)*step);if(cart[k]<p.moq&&b.dataset.v==='-1')cart[k]=0;updCart();render()});
+  $('#total').textContent=eur(tot);
+  const ok=tot>=300;$('#minNote').textContent=ok?'Cumple el pedido mínimo de 300 €.':`Le faltan ${eur(300-tot)} para el pedido mínimo de 300 €.`;
+  $('#minNote').style.color=ok?'var(--green)':'var(--muted)';
+  $('#sendOrder').disabled=!ids.length;$('#sendOrder').style.opacity=ids.length?1:.5;
+}
+const openCart=()=>{$('#drawer').classList.add('on');$('#scrim').classList.add('on');$('#drawer').setAttribute('aria-hidden',false)};
+const closeCart=()=>{$('#drawer').classList.remove('on');$('#scrim').classList.remove('on');$('#drawer').setAttribute('aria-hidden',true)};
+$('#openCart').onclick=openCart;$('#closeCart').onclick=closeCart;$('#scrim').onclick=closeCart;
+const mkRef=()=>'EC-'+new Date().getFullYear()+'-'+String(Math.floor(1000+Math.random()*9000));
+$('#sendOrder').onclick=()=>{$('#ref').textContent=mkRef();$('#drawer').classList.add('sent')};
+$('#newOrder').onclick=()=>{for(const k in cart)delete cart[k];$('#drawer').classList.remove('sent');updCart();render();closeCart()};
+render();updCart();
+
+let tt;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('on'),2200)}
+
+/* Tipo de contacto desde las tarjetas */
+$$('[data-type]').forEach(a=>a.addEventListener('click',()=>{const r=document.querySelector(`input[name=tipo][value=${a.dataset.type}]`);if(r)r.checked=true}));
+
+/* Formulario */
+$('#form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;let ok=true;
+  const chk=(el,cond)=>{const w=el.closest('div');w.classList.toggle('invalid',!cond);if(!cond)ok=false};
+  chk($('#f-n'),$('#f-n').value.trim().length>1);chk($('#f-c'),$('#f-c').value.trim().length>1);
+  chk($('#f-e'),/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('#f-e').value));chk($('#f-m'),$('#f-m').value.trim().length>3);
+  const w=$('#f-ok').closest('div');w.classList.toggle('invalid',!$('#f-ok').checked);if(!$('#f-ok').checked)ok=false;
+  if(ok){f.classList.add('sent');$$('#form input,#form textarea,#form button').forEach(x=>x.disabled=true)}else{const first=f.querySelector('.invalid input,.invalid textarea');first&&first.focus()}
+});
+
+/* Legal */
+const L={
+ aviso:['Aviso legal','<p>Titular: Eurocode Market S.L., NIF B10794667, con domicilio en Calle Peña Trevinca 23, Esc. 1, Planta 0, Puerta 3, 49032 Zamora.</p><p>Texto de ejemplo del boceto. En la versión definitiva se incluye el aviso legal completo conforme a la LSSI-CE, revisado con la empresa.</p>'],
+ priv:['Política de privacidad','<p>Responsable: Eurocode Market S.L. Finalidad: atender solicitudes comerciales y de pedido. Legitimación: consentimiento e interés legítimo. No se ceden datos a terceros salvo obligación legal. Puede ejercer sus derechos escribiendo a la dirección de contacto.</p><p>Texto de ejemplo del boceto, a adaptar al RGPD y la LOPDGDD en la versión definitiva.</p>'],
+ cookies:['Política de cookies','<p>Esta web usa cookies técnicas necesarias y, solo con su consentimiento, cookies de analítica. Puede cambiar su elección en cualquier momento.</p><p>Texto de ejemplo del boceto.</p>']};
+const openLegal=k=>{$('#mTitle').textContent=L[k][0];$('#mBody').innerHTML=L[k][1];$('#modal').classList.add('on');$('#mClose').focus()};
+$$('[data-legal]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();openLegal(b.dataset.legal)}));
+$('#mClose').onclick=()=>$('#modal').classList.remove('on');$('#modal').onclick=e=>{if(e.target.id==='modal')$('#modal').classList.remove('on')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#modal').classList.remove('on');closeCart();closeBot()}});
+
+/* Cookies */
+try{if(!localStorage.getItem('ec_ck'))setTimeout(()=>$('#cookies').classList.add('on'),6000)}catch(e){}
+$$('[data-ck]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('ec_ck',b.dataset.ck)}catch(e){}$('#cookies').classList.remove('on')});
+
+/* Reveal */
+if(!reduce&&'IntersectionObserver' in window){document.documentElement.classList.add('js-motion');
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  $$('.rv').forEach(el=>io.observe(el));}
+
+/* ---------- Chatbot (guion de demostración) ---------- */
+const bot=$('#bot'),msgs=$('#msgs');let started=false,state={};
+function openBot(){bot.classList.add('on');bot.setAttribute('aria-hidden',false);$('#botLaunch').style.display='none';if(!started){started=true;greet()}setTimeout(()=>$('#botIn').focus(),300)}
+function closeBot(){bot.classList.remove('on');bot.setAttribute('aria-hidden',true);$('#botLaunch').style.display=''}
+$$('[data-open-bot]').forEach(b=>b.addEventListener('click',openBot));$('#botClose').onclick=closeBot;
+function add(t,who){const d=document.createElement('div');d.className='m '+who;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
+function chips(opts){const c=document.createElement('div');c.className='chips';opts.forEach(([label,fn])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>{c.remove();add(label,'u');fn()};c.appendChild(b)});msgs.appendChild(c);msgs.scrollTop=msgs.scrollHeight}
+function say(t,then,delay){const ty=document.createElement('div');ty.className='typing';ty.innerHTML='<i></i><i></i><i></i>';msgs.appendChild(ty);msgs.scrollTop=msgs.scrollHeight;
+  setTimeout(()=>{ty.remove();add(t,'b');then&&then()},reduce?50:(delay||650))}
+function menu(){chips([['Hacer un pedido',order],['Consultar stock',stock],['Pedido mínimo y envíos',ship],['Hablar con un agente',agent]])}
+function greet(){say('Hola, soy el asistente de pedidos de Eurocode Market. Puedo tomar su pedido, consultar stock o ponerle con un agente.\n¿Qué necesita?',menu)}
+function order(){state={step:'cat'};say('Perfecto. ¿De qué línea de producto?',()=>chips([['Textil',()=>pickCat('textil')],['Calzado y piel',()=>pickCat('piel')],['Alimentación',()=>pickCat('alim')]]))}
+function pickCat(c){const items=P.filter(p=>p.c===c);say('Estas son las referencias disponibles ahora mismo:',()=>chips(items.map(p=>[`${p.n} · ${eur(p.p)}`,()=>pickProd(p)])))}
+function pickProd(p){state={step:'qty',p};say(`${p.n}\nOrigen: ${p.o}\nMínimo: ${p.moq} ${p.u}\n\n¿Cuántas ${p.u==='ud.'?'unidades':p.u} quiere? Escriba la cantidad.`)}
+function stock(){say('Indíqueme el producto (por ejemplo «camiseta», «queso» o «bolso») y le digo la disponibilidad.',()=>{state={step:'stock'}})}
+function ship(){say('Pedido mínimo: 300 € sin IVA combinando cualquier línea.\nEntrega: 48–72 h en península para producto en stock.\nPortes gratis a partir de 900 €.\nPago a 30 días desde el segundo pedido.',()=>chips([['Hacer un pedido',order],['Volver al menú',()=>say('¿Algo más?',menu)]]))}
+function agent(){state={step:'agentName'};say('Le pongo en contacto con un agente. ¿Cuál es su nombre y el de su empresa?')}
+function finishOrder(){const p=state.p,qn=state.q,tot=p.p*qn;
+  say(`Resumen:\n${qn} ${p.u} · ${p.n}\nTotal estimado: ${eur(tot)} sin IVA${tot<300?'\n(Por debajo del mínimo de 300 €: puede completar con otras referencias).':''}\n\n¿Lo confirmo?`,()=>chips([['Confirmar pedido',()=>{state={step:'contact',p,q:qn};say('Para enviarle la confirmación, ¿a qué correo o teléfono le escribimos?')}],['Añadir otro producto',()=>{addToCart(p.id,qn);order()}],['Cancelar',()=>{state={};say('Cancelado. ¿Le ayudo con otra cosa?',menu)}]]))}
+$('#botForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#botIn').value.trim();if(!v)return;$('#botIn').value='';add(v,'u');handle(v)});
+function handle(v){const t=v.toLowerCase();
+  if(state.step==='qty'){const n=parseInt(t.replace(/\D/g,''),10);if(!n){say('Indíqueme la cantidad con un número, por favor.');return}
+    if(n<state.p.moq){say(`El mínimo para esta referencia es ${state.p.moq} ${state.p.u}. ¿Lo ajusto a ${state.p.moq}?`,()=>chips([[`Sí, ${state.p.moq}`,()=>{state.q=state.p.moq;finishOrder()}],['Elegir otro producto',order]]));return}
+    state.q=n;finishOrder();return}
+  if(state.step==='contact'){const {p,q:qn}=state;addToCart(p.id,qn);const r=mkRef();state={};
+    say(`Pedido registrado con la referencia ${r}.\nUn agente le confirmará stock y plazo en menos de 24 h en ${v}.\nTambién lo tiene en «Mi pedido», arriba a la derecha.`,()=>chips([['Hacer otro pedido',order],['Ver mi pedido',()=>{openCart();say('Le he abierto su solicitud.',menu)}]]));return}
+  if(state.step==='agentName'){state={step:'agentContact',n:v};say('Gracias. ¿En qué teléfono o correo le localizamos?');return}
+  if(state.step==='agentContact'){state={};say(`Hecho. Un agente comercial le contactará hoy en ${v}. Horario: lunes a viernes de 8:30 a 18:00.`,menu);return}
+  if(state.step==='stock'){const p=P.find(x=>x.n.toLowerCase().split(/\s+/).some(w=>w.length>3&&t.includes(w)));state={};
+    if(p){say(`${p.n}: disponible en stock (${Math.floor(200+Math.random()*900)} ${p.u}). Entrega en 48–72 h.`,()=>chips([[`Pedir ${p.n.split(' ').slice(0,2).join(' ')}`,()=>pickProd(p)],['Volver al menú',()=>say('¿Algo más?',menu)]]))}
+    else say('No encuentro ese producto en stock inmediato, pero podemos conseguirlo bajo pedido. ¿Quiere que le llame un agente?',()=>chips([['Sí, que me llamen',agent],['Volver al menú',()=>say('¿Algo más?',menu)]]));return}
+  if(/pedido|comprar|pedir|encargar/.test(t)&&!/m[ií]nimo/.test(t))return order();
+  if(/m[ií]nimo|env[ií]o|portes|entrega|plazo|pago/.test(t))return ship();
+  if(/stock|disponib|hay /.test(t))return stock();
+  if(/agente|persona|llam|tel[eé]fono|humano/.test(t))return agent();
+  if(/hola|buenas|buenos/.test(t))return say('¡Hola! ¿En qué puedo ayudarle?',menu);
+  if(/horario|abr/.test(t))return say('Atendemos de lunes a viernes de 8:30 a 18:00. Este asistente funciona 24/7.',menu);
+  if(/particular|tienda f[ií]sica/.test(t))return say('Vendemos solo a empresas y autónomos con actividad comercial. Para abrir cuenta necesitamos su NIF.',menu);
+  const p=P.find(x=>x.n.toLowerCase().split(/\s+/).some(w=>w.length>3&&t.includes(w)));
+  if(p)return say(`Tenemos ${p.n} a ${eur(p.p)} (mínimo ${p.moq} ${p.u}).`,()=>chips([['Pedirlo',()=>pickProd(p)],['Ver otras opciones',menu]]));
+  say('No estoy seguro de haberle entendido. Puedo ayudarle con esto:',menu);
+}
+})();
+</script>
+</body>
+</html>
