@@ -26,3 +26,7 @@ After adding or replacing images in `public/img/`, run `python scripts/make-thum
 To refresh the CV PDFs after changing the CV: build, run `npx astro preview --port 4321`, then `bash scripts/make-cv-pdf.sh`, and build again.
 
 Every push to `main` publishes the site through `.github/workflows/deploy.yml`.
+
+## License
+
+The code is under the [MIT License](LICENSE). Texts, images and CV content are © Óscar Romero Quincoces, all rights reserved.
