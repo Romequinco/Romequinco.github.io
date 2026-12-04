@@ -429,8 +429,8 @@
       }
      ],
      "say": {
-      "en": "A bot in Albujón Energy's team group. It reads every message and voice note, picks out new tasks, updates and finished work, and posts a summary at 8:30 and 17:00 on weekdays, with buttons to confirm what got done. The team uses it every day.",
-      "es": "Un bot en el grupo del equipo de Albujón Energy. Lee cada mensaje y nota de voz, detecta tareas nuevas, avances y trabajo terminado, y publica un resumen a las 8:30 y a las 17:00 de lunes a viernes, con botones para confirmar lo que está hecho. El equipo lo usa a diario."
+      "en": "A bot in the team group of a small energy company. It reads every message and voice note, picks out new tasks, updates and finished work, and posts a summary at 8:30 and 17:00 on weekdays, with buttons to confirm what got done. The team uses it every day.",
+      "es": "Un bot en el grupo del equipo de una pequeña empresa del sector energético. Lee cada mensaje y nota de voz, detecta tareas nuevas, avances y trabajo terminado, y publica un resumen a las 8:30 y a las 17:00 de lunes a viernes, con botones para confirmar lo que está hecho. El equipo lo usa a diario."
      },
      "how": {
       "en": "Python, Claude for classification, Gemini for voice notes and Postgres, running on Railway.",

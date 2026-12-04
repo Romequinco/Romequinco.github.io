@@ -222,8 +222,8 @@
    "es": "En solitario, en producción"
   },
   "context": {
-   "en": "Albujón Energy",
-   "es": "Albujón Energy"
+   "en": "A small energy company",
+   "es": "Una pequeña empresa del sector energético"
   },
   "stack": [
    "Python",
@@ -250,8 +250,8 @@
      "es": "Qué hace"
     },
     "body": {
-     "en": "<p>The bot reads every message in Albujón Energy's team group and classifies it as a new task, an update, a context problem or finished work. It reacts with a thumbs-up when it records something and stays quiet when a message is just chat. Voice notes are transcribed with Gemini and go through the same pipeline; photos and videos only get an acknowledgement.</p><ul><li>At 8:30 on weekdays it posts the open tasks; at 17:00 it posts the day's review.</li><li>Tasks waiting for confirmation come with inline buttons, done or still open, and that mode expires at midnight.</li><li>Commands let anyone list, create, close or change the state of a task by hand. The team uses it every day.</li></ul>",
-     "es": "<p>El bot lee cada mensaje del grupo del equipo de Albujón Energy y lo clasifica como tarea nueva, avance, problema de contexto o trabajo terminado. Reacciona con un pulgar arriba cuando registra algo y no dice nada cuando el mensaje es solo conversación. Las notas de voz se transcriben con Gemini y siguen el mismo camino; las fotos y los vídeos solo reciben un acuse.</p><ul><li>A las 8:30 de los días laborables publica las tareas abiertas; a las 17:00, el repaso del día.</li><li>Las tareas pendientes de confirmar llevan botones, hecha o sigue abierta, y ese modo caduca a medianoche.</li><li>Con comandos, cualquiera puede listar, crear, cerrar o cambiar de estado una tarea a mano. El equipo lo usa a diario.</li></ul>"
+     "en": "<p>The bot reads every message in the team group of a small energy company and classifies it as a new task, an update, a context problem or finished work. It reacts with a thumbs-up when it records something and stays quiet when a message is just chat. Voice notes are transcribed with Gemini and go through the same pipeline; photos and videos only get an acknowledgement.</p><ul><li>At 8:30 on weekdays it posts the open tasks; at 17:00 it posts the day's review.</li><li>Tasks waiting for confirmation come with inline buttons, done or still open, and that mode expires at midnight.</li><li>Commands let anyone list, create, close or change the state of a task by hand. The team uses it every day.</li></ul>",
+     "es": "<p>El bot lee cada mensaje del grupo del equipo de una pequeña empresa del sector energético y lo clasifica como tarea nueva, avance, problema de contexto o trabajo terminado. Reacciona con un pulgar arriba cuando registra algo y no dice nada cuando el mensaje es solo conversación. Las notas de voz se transcriben con Gemini y siguen el mismo camino; las fotos y los vídeos solo reciben un acuse.</p><ul><li>A las 8:30 de los días laborables publica las tareas abiertas; a las 17:00, el repaso del día.</li><li>Las tareas pendientes de confirmar llevan botones, hecha o sigue abierta, y ese modo caduca a medianoche.</li><li>Con comandos, cualquiera puede listar, crear, cerrar o cambiar de estado una tarea a mano. El equipo lo usa a diario.</li></ul>"
     }
    },
    {
