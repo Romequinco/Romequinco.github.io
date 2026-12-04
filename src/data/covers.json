@@ -982,5 +982,46 @@
    "en": "68 KIDs from Bestinver, Cobas and Azvalor",
    "es": "68 KID de Bestinver, Cobas y Azvalor"
   }
+ },
+ "kobo-ai-reader": {
+  "kpis": [
+   {
+    "v": "€0",
+    "ves": "0 €",
+    "l": {
+     "en": "spent on AI",
+     "es": "de gasto en IA"
+    }
+   },
+   {
+    "v": "4",
+    "l": {
+     "en": "free LLM plans",
+     "es": "planes de LLM gratis"
+    }
+   },
+   {
+    "v": "13",
+    "l": {
+     "en": "tests, all passing",
+     "es": "tests en verde"
+    }
+   }
+  ],
+  "brand": "#C9A45C",
+  "images": [
+   {
+    "src": "/img/p/kobo-ai-reader/portada.webp",
+    "w": 1600,
+    "h": 1000,
+    "caption": null
+   },
+   {
+    "src": "/img/p/kobo-ai-reader/portada-lector.webp",
+    "w": 1600,
+    "h": 1000,
+    "caption": null
+   }
+  ]
  }
 }

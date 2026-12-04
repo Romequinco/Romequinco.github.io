@@ -1562,5 +1562,69 @@
     }
    }
   ]
+ },
+ "kobo-ai-reader": {
+  "year": "2026",
+  "role": {
+   "en": "Solo, personal project",
+   "es": "En solitario, proyecto personal"
+  },
+  "context": {
+   "en": "For home",
+   "es": "Para casa"
+  },
+  "stack": [
+   "TypeScript",
+   "Cloudflare Workers",
+   "Durable Objects (SQLite)",
+   "Cloudflare R2",
+   "Gemini · Groq · OpenRouter · Workers AI",
+   "OPDS 1.2",
+   "KOReader + KOAssistant",
+   "Vitest",
+   "PowerShell"
+  ],
+  "sections": [
+   {
+    "title": {
+     "en": "The problem",
+     "es": "El problema"
+    },
+    "body": {
+     "en": "<p>An e-reader is great for reading, but when a word, a character or an old expression gets in the way, you have to leave the book to look it up. I wanted the answer inside the book, in Spanish, for someone who isn't technical, without a server at home and without a monthly AI bill.</p>",
+     "es": "<p>Un e-reader es muy cómodo para leer, pero cuando una palabra, un personaje o una expresión antigua se atraviesa, hay que salir del libro para buscarla. Quería la respuesta dentro del libro, en español, para alguien que no es técnico, sin un servidor en casa y sin una factura mensual de IA.</p>"
+    }
+   },
+   {
+    "title": {
+     "en": "What it does",
+     "es": "Qué hace"
+    },
+    "body": {
+     "en": "<p>On the Kobo, KOReader with the KOAssistant plugin adds AI buttons to the selection menu: explain a passage simply, who is this character, a short summary, translation and an AI dictionary, plus X-Ray, summaries and quizzes for the whole book.</p><ul><li><b>AI at zero cost</b>: a Worker that speaks the OpenAI API and tries Gemini, Groq, OpenRouter's free models and Workers AI in that order. Each one only gets requests that fit in its free plan, so long summaries go to the long-context models.</li><li><b>Its own library</b>: the family's epubs live in R2 and the Worker serves them as an OPDS catalogue with sections, authors and accent-insensitive search, which the reader browses and downloads from.</li><li><b>Books checked before they arrive</b>: the upload script rejects an epub with DRM, missing chapters, a bad PDF conversion or a translation that isn't Spain's Spanish.</li><li><b>Set up by script</b>: one PowerShell script checks the firmware, installs KOReader, plugins, dictionaries and fonts, and leaves everything in Spanish.</li></ul>",
+     "es": "<p>En el Kobo, KOReader con el plugin KOAssistant añade botones de IA al menú de selección: explicar un pasaje fácil, quién es este personaje, un resumen corto, traducir y un diccionario con IA, además de X-Ray, resúmenes y cuestionarios del libro entero.</p><ul><li><b>IA a coste cero</b>: un Worker que habla la API de OpenAI y prueba Gemini, Groq, los modelos gratuitos de OpenRouter y Workers AI, en ese orden. Cada uno solo recibe peticiones que caben en su plan gratuito, así que los resúmenes largos van a los modelos de contexto largo.</li><li><b>Una biblioteca propia</b>: los epubs de casa viven en R2 y el Worker los sirve como catálogo OPDS con secciones, autores y búsqueda sin tildes, desde el que el lector busca y descarga.</li><li><b>Libros revisados antes de llegar</b>: el script de subida rechaza un epub con DRM, con capítulos que faltan, mal convertido desde PDF o con una traducción que no es castellano de España.</li><li><b>Montado por script</b>: un script de PowerShell comprueba el firmware, instala KOReader, plugins, diccionarios y fuentes, y lo deja todo en español.</li></ul>"
+    }
+   },
+   {
+    "title": {
+     "en": "How it's built",
+     "es": "Cómo está hecho"
+    },
+    "body": {
+     "en": "<p>A TypeScript Worker on Cloudflare's free plan with two routes: an OpenAI-compatible chat endpoint, with SSE streaming and tool calls, and an OPDS 1.2 feed. A Durable Object with SQLite keeps the daily count and each provider's pause: a 429 waits for its retry-after, a 5xx 30 seconds, a bad key 30 minutes and a retired model 12 hours. The Worker only switches provider before the first byte, never in the middle of an answer.</p><p>Access needs a Bearer token for the AI and a password for the catalogue, both compared in constant time, with a cap of 300 requests a day. Logs keep only the provider and the HTTP code, never the text. 13 tests run on Miniflare.</p>",
+     "es": "<p>Un Worker en TypeScript sobre el plan gratuito de Cloudflare con dos rutas: un endpoint de chat compatible con OpenAI, con streaming SSE y llamadas a herramientas, y un feed OPDS 1.2. Un Durable Object con SQLite guarda el contador diario y la pausa de cada proveedor: un 429 espera lo que diga su retry-after, un 5xx 30 segundos, una clave mala 30 minutos y un modelo retirado 12 horas. El Worker solo cambia de proveedor antes del primer byte, nunca a mitad de una respuesta.</p><p>El acceso pide un token Bearer para la IA y una contraseña para el catálogo, las dos comparadas en tiempo constante, con un tope de 300 peticiones al día. Los registros solo guardan el proveedor y el código HTTP, nunca el texto. 13 tests corren sobre Miniflare.</p>"
+    }
+   },
+   {
+    "title": {
+     "en": "What I learned",
+     "es": "Lo que aprendí"
+    },
+    "body": {
+     "en": "<p>The free Workers plan allows about 10 ms of CPU per request, and opening an epub to read its title, author and cover doesn't fit. So that work moved to the PC: the upload script pulls the metadata out of each epub and writes it to a catalogo.json in R2, and the Worker only reads that index.</p>",
+     "es": "<p>El plan gratuito de Workers da unos 10 ms de CPU por petición, y abrir un epub para leer su título, autor y portada no cabe. Así que ese trabajo pasó al PC: el script de subida saca los metadatos de cada epub y los escribe en un catalogo.json en R2, y el Worker solo lee ese índice.</p>"
+    }
+   }
+  ]
  }
 }

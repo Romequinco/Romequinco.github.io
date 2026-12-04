@@ -559,6 +559,84 @@
      },
      "links": [],
      "slug": "miax-asesor"
+    },
+    {
+     "name": {
+      "en": "Kobo AI reader",
+      "es": "Lector Kobo con IA"
+     },
+     "short": {
+      "en": "An e-reader that explains what you read, with free AI",
+      "es": "Un e-reader que explica lo que lees, con IA gratis"
+     },
+     "status": {
+      "en": "Personal tool",
+      "es": "Herramienta personal"
+     },
+     "images": [
+      {
+       "src": "/img/p/kobo-ai-reader/lectura.webp",
+       "w": 1800,
+       "h": 3200,
+       "caption": {
+        "en": "Screen recreation: hold a finger on a phrase and the AI buttons appear next to the usual ones",
+        "es": "Recreación de la pantalla: al mantener el dedo sobre una frase, los botones de IA salen junto a los de siempre"
+       }
+      },
+      {
+       "src": "/img/p/kobo-ai-reader/respuesta.webp",
+       "w": 1800,
+       "h": 3200,
+       "caption": {
+        "en": "KOAssistant's answer, streamed from the Worker",
+        "es": "La respuesta de KOAssistant, que llega en streaming desde el Worker"
+       }
+      },
+      {
+       "src": "/img/p/kobo-ai-reader/inicio.webp",
+       "w": 1800,
+       "h": 3200,
+       "caption": {
+        "en": "Home screen with Simple UI: keep reading, recent books and shortcuts to the catalogue",
+        "es": "El inicio con Simple UI: seguir leyendo, recientes y accesos al catálogo"
+       }
+      },
+      {
+       "src": "/img/p/kobo-ai-reader/catalogo.webp",
+       "w": 1800,
+       "h": 3200,
+       "caption": {
+        "en": "The home library's OPDS catalogue, served by the Worker from R2, with its sections",
+        "es": "El catálogo OPDS «Libros de casa», servido por el Worker desde R2, con sus secciones"
+       }
+      },
+      {
+       "svg": "<svg class=\"dg\" preserveaspectratio=\"xMinYMin meet\" role=\"img\" viewbox=\"0 0 620 330\">\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"292\" x=\"1\" y=\"1\"></rect>\n<text x=\"16\" y=\"28\"><tspan lang=\"en\">Kobo with KOReader</tspan><tspan lang=\"es\">Kobo con KOReader</tspan></text>\n<text class=\"s\" x=\"16\" y=\"48\"><tspan lang=\"en\">KOAssistant and the OPDS catalogue</tspan><tspan lang=\"es\">KOAssistant y el catálogo OPDS</tspan></text>\n<path class=\"l\" d=\"M136,64 V128\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" x=\"148\" y=\"92\"><tspan lang=\"en\">a passage to explain,</tspan><tspan lang=\"es\">un pasaje que explicar,</tspan></text>\n<text class=\"s\" x=\"148\" y=\"108\"><tspan lang=\"en\">or a book to download</tspan><tspan lang=\"es\">o un libro que bajar</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"292\" x=\"1\" y=\"132\"></rect>\n<text x=\"16\" y=\"159\"><tspan lang=\"en\">Cloudflare Worker</tspan><tspan lang=\"es\">Cloudflare Worker</tspan></text>\n<text class=\"s\" x=\"16\" y=\"179\"><tspan lang=\"en\">token, daily cap, pauses in SQLite</tspan><tspan lang=\"es\">token, límite diario, pausas en SQLite</tspan></text>\n<path class=\"l\" d=\"M136,195 V258\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" x=\"148\" y=\"223\"><tspan lang=\"en\">only what fits in</tspan><tspan lang=\"es\">solo lo que cabe en</tspan></text>\n<text class=\"s\" x=\"148\" y=\"239\"><tspan lang=\"en\">each free plan</tspan><tspan lang=\"es\">cada plan gratuito</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"292\" x=\"1\" y=\"262\"></rect>\n<text x=\"16\" y=\"289\"><tspan lang=\"en\">Free AI in a cascade</tspan><tspan lang=\"es\">IA gratuita en cascada</tspan></text>\n<text class=\"s\" x=\"16\" y=\"309\"><tspan lang=\"en\">Gemini → Groq → OpenRouter → Workers AI</tspan><tspan lang=\"es\">Gemini → Groq → OpenRouter → Workers AI</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"280\" x=\"338\" y=\"1\"></rect>\n<text x=\"353\" y=\"28\"><tspan lang=\"en\">PC with PowerShell</tspan><tspan lang=\"es\">PC con PowerShell</tspan></text>\n<text class=\"s\" x=\"353\" y=\"48\"><tspan lang=\"en\">checks every epub before upload</tspan><tspan lang=\"es\">revisa cada epub antes de subirlo</tspan></text>\n<path class=\"l\" d=\"M478,64 V128\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" text-anchor=\"end\" x=\"468\" y=\"92\"><tspan lang=\"en\">DRM, missing chapters,</tspan><tspan lang=\"es\">DRM, capítulos que faltan,</tspan></text>\n<text class=\"s\" text-anchor=\"end\" x=\"468\" y=\"108\"><tspan lang=\"en\">Spain's Spanish</tspan><tspan lang=\"es\">castellano de España</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"280\" x=\"338\" y=\"132\"></rect>\n<text x=\"353\" y=\"159\"><tspan lang=\"en\">Cloudflare R2</tspan><tspan lang=\"es\">Cloudflare R2</tspan></text>\n<text class=\"s\" x=\"353\" y=\"179\"><tspan lang=\"en\">epubs, covers and catalogo.json</tspan><tspan lang=\"es\">epubs, portadas y catalogo.json</tspan></text>\n<path class=\"l\" d=\"M337,163 H298\" marker-end=\"url(#ah)\"></path>\n<path class=\"l\" d=\"M294,293 H334\" marker-end=\"url(#ah)\"></path>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"280\" x=\"338\" y=\"262\"></rect>\n<text x=\"353\" y=\"289\"><tspan lang=\"en\">Answer on the reader</tspan><tspan lang=\"es\">Respuesta en el lector</tspan></text>\n<text class=\"s\" x=\"353\" y=\"309\"><tspan lang=\"en\">streamed as OpenAI-style SSE</tspan><tspan lang=\"es\">en streaming, en SSE de OpenAI</tspan></text>\n</svg>",
+       "caption": {
+        "en": "How it works: the reader asks the Worker, and the PC uploads the books to R2",
+        "es": "Cómo funciona: el lector pregunta al Worker y el PC sube los libros a R2"
+       }
+      },
+      {
+       "src": "/img/p/kobo-ai-reader/tests.webp",
+       "w": 2000,
+       "h": 1364,
+       "caption": {
+        "en": "The Worker's 13 tests on Miniflare: cascade, pauses, daily cap and OPDS catalogue",
+        "es": "Los 13 tests del Worker sobre Miniflare: cascada, pausas, límite diario y catálogo OPDS"
+       }
+      }
+     ],
+     "say": {
+      "en": "A Kobo Libra Colour with KOReader and an AI assistant that explains passages, translates, summarises and builds an X-Ray of the characters, with no server at home and nothing to pay for the AI. A Cloudflare Worker spreads the questions across four free LLM plans and also serves the family library as a password-protected OPDS catalogue.",
+      "es": "Un Kobo Libra Colour con KOReader y un asistente de IA que explica pasajes, traduce, resume y hace el X-Ray de los personajes, sin servidor en casa y sin pagar por la IA. Un Cloudflare Worker reparte las preguntas entre cuatro planes gratuitos de LLM y además sirve la biblioteca de casa como catálogo OPDS con contraseña."
+     },
+     "how": {
+      "en": "TypeScript on Cloudflare Workers, a Durable Object for state, R2 for the books and PowerShell scripts that set up the reader.",
+      "es": "TypeScript en Cloudflare Workers, un Durable Object para el estado, R2 para los libros y scripts de PowerShell que preparan el lector."
+     },
+     "links": [],
+     "slug": "kobo-ai-reader"
     }
    ]
   },
