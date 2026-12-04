@@ -526,8 +526,8 @@
        "w": 1440,
        "h": 900,
        "caption": {
-        "en": "3D knowledge graph: 352 concepts and 2,198 links, coloured by field",
-        "es": "Grafo de conocimiento en 3D: 352 conceptos y 2.198 enlaces, coloreados por área"
+        "en": "3D knowledge graph: 352 nodes and 2,200 links, coloured by field",
+        "es": "Grafo de conocimiento en 3D: 352 nodos y 2.200 enlaces, coloreados por área"
        }
       },
       {
@@ -1830,8 +1830,8 @@
        "w": 1489,
        "h": 984,
        "caption": {
-        "en": "Predicted against real sales per store, January to July 2015",
-        "es": "Ventas previstas frente a reales por tienda, de enero a julio de 2015"
+        "en": "Base model: predicted against real sales per store, January to July 2015",
+        "es": "Modelo base: ventas previstas frente a reales por tienda, de enero a julio de 2015"
        }
       },
       {
@@ -1845,8 +1845,8 @@
       }
      ],
      "say": {
-      "en": "One LSTM branch reads the last 30 open days and an embedding branch reads each store's fixed traits, such as type, range and competition. On the 2015 test period, R² was above 0.6 in seven of the nine stores and negative in one. Team of 3.",
-      "es": "Una rama LSTM lee los últimos 30 días de apertura y otra de embeddings lee los rasgos fijos de cada tienda, como el tipo, el surtido o la competencia. En el periodo de test de 2015, el R² pasó de 0,6 en siete de las nueve tiendas y fue negativo en una. Equipo de 3."
+      "en": "One LSTM branch reads the last 30 open days and an embedding branch reads each store's fixed traits, such as type, range and competition. After 41 experiments, the best model reached a mean R² of 0.677 on the 2015 test period, above 0.6 in seven of the nine stores; the two hardest stayed at 0.44 and 0.30. Team of 3.",
+      "es": "Una rama LSTM lee los últimos 30 días de apertura y otra de embeddings lee los rasgos fijos de cada tienda, como el tipo, el surtido o la competencia. Tras 41 experimentos, el mejor modelo llegó a un R² medio de 0,677 en el test de 2015, por encima de 0,6 en siete de las nueve tiendas; las dos más difíciles se quedaron en 0,44 y 0,30. Equipo de 3."
      },
      "how": null,
      "links": [
@@ -1908,8 +1908,8 @@
       }
      ],
      "say": {
-      "en": "A team hackathon: forecast six indices day by day for 252 steps, each prediction feeding the next, scored by average RMSE. We set flat, drift and random-walk baselines first and spent the network effort on the indices that needed it. Team of 3.",
-      "es": "Un hackathon por equipos: predecir seis índices día a día durante 252 pasos, en los que cada predicción alimenta la siguiente, con el RMSE medio como nota. Primero fijamos baselines plano, con deriva y de paseo aleatorio, y dedicamos las redes a los índices que lo necesitaban. Equipo de 3."
+      "en": "A team hackathon: forecast six indices day by day for 252 steps, each prediction feeding the next, scored by average RMSE. We set flat, drift and random-walk baselines first. On index B a three-seed LSTM ensemble cut the backtest RMSE from 31,852 (flat) to 17,088; on index C the flat line won, 8,805 against 9,004. Team of 3.",
+      "es": "Un hackathon por equipos: predecir seis índices día a día durante 252 pasos, en los que cada predicción alimenta la siguiente, con el RMSE medio como nota. Primero fijamos baselines plano, con deriva y de paseo aleatorio. En el índice B, un ensemble de tres LSTM bajó el RMSE del backtest de 31.852 (plano) a 17.088; en el C ganó la línea plana, 8.805 frente a 9.004. Equipo de 3."
      },
      "how": null,
      "links": [
