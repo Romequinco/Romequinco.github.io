@@ -2052,10 +2052,7 @@
       "en": "Scoring bank transactions for fraud",
       "es": "Puntuar el fraude en transacciones bancarias"
      },
-     "status": {
-      "en": "In progress",
-      "es": "En curso"
-     },
+     "status": null,
      "images": [
       {
        "src": "/img/p/fraud-detection/1.webp",
@@ -2086,8 +2083,8 @@
       }
      ],
      "say": {
-      "en": "170,884 transactions, 0.17% of them fraud, scored by area under the precision-recall curve. So far it reaches 0.696 against the 0.567 starting baseline; the final version is due on 29 October. Team of 3.",
-      "es": "170.884 transacciones, un 0,17 % de ellas fraudulentas, evaluadas por el área bajo la curva precisión-recall. Por ahora llega a 0,696 frente al 0,567 de partida; la versión final se entrega el 29 de octubre. Equipo de 3."
+      "en": "170,884 transactions, 0.17% of them fraud, scored by area under the precision-recall curve. The final model, a rank blend of four tree models, reaches 0.822 on test (0.866 in cross-validation) against the 0.567 starting baseline. Team of 3.",
+      "es": "170.884 transacciones, un 0,17 % de ellas fraudulentas, evaluadas por el área bajo la curva precisión-recall. El modelo final, una mezcla por rangos de cuatro modelos de árboles, llega a 0,822 en test (0,866 en validación cruzada) frente al 0,567 de partida. Equipo de 3."
      },
      "how": null,
      "links": [

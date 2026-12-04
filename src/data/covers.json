@@ -752,11 +752,11 @@
  "fraud-detection": {
   "kpis": [
    {
-    "v": "0.696",
-    "ves": "0,696",
+    "v": "0.822",
+    "ves": "0,822",
     "l": {
-     "en": "AUPRC so far",
-     "es": "AUPRC por ahora"
+     "en": "AUPRC on test",
+     "es": "AUPRC en test"
     }
    },
    {

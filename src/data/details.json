@@ -1307,12 +1307,12 @@
    },
    {
     "title": {
-     "en": "So far",
-     "es": "Hasta ahora"
+     "en": "Results",
+     "es": "Resultados"
     },
     "body": {
-     "en": "<p>A 10-component Gaussian mixture with a log amount and an amount-frequency feature reaches 0.696, against the 0.567 starting baseline. With only 89 frauds in the test set, differences of 0.05 aren't conclusive, so cross-validation decides. The final version is due on 29 October.</p>",
-     "es": "<p>Una mezcla gaussiana de 10 componentes, con el importe en logaritmo y una variable de frecuencia del importe, llega a 0,696 frente al 0,567 de partida. Con solo 89 fraudes en el test, diferencias de 0,05 no son concluyentes, así que decide la validación cruzada. La versión final se entrega el 29 de octubre.</p>"
+     "en": "<p>The final model averages the ranks of XGBoost, CatBoost, LightGBM and a random forest. It reaches 0.822 on test and 0.866 in cross-validation, against the 0.567 starting baseline. With only 89 frauds in the test set, differences of 0.05 aren't conclusive, so cross-validation decides. Rebalancing, hyperparameter tuning and adding the unsupervised scores didn't improve it.</p>",
+     "es": "<p>El modelo final promedia los rangos de XGBoost, CatBoost, LightGBM y un random forest. Llega a 0,822 en test y 0,866 en validación cruzada, frente al 0,567 de partida. Con solo 89 fraudes en el test, diferencias de 0,05 no son concluyentes, así que decide la validación cruzada. Reequilibrar las clases, ajustar hiperparámetros y añadir las puntuaciones no supervisadas no lo mejoraron.</p>"
     }
    }
   ]
