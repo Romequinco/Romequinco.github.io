@@ -140,17 +140,17 @@
     }
    },
    {
-    "v": "3",
+    "v": "v1",
     "l": {
-     "en": "keys to file each document",
-     "es": "claves para archivar cada documento"
+     "en": "in production until 2026",
+     "es": "en producción hasta 2026"
     }
    },
    {
-    "v": "2",
+    "v": "v2",
     "l": {
-     "en": "channels: Telegram and WhatsApp",
-     "es": "canales: Telegram y WhatsApp"
+     "en": "in development",
+     "es": "en desarrollo"
     }
    }
   ],
