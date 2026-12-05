@@ -2238,8 +2238,8 @@
       }
      ],
      "say": {
-      "en": "The tests I ran before the production Telegram bot: a backend that receives WhatsApp messages through Meta's webhook, keeps each conversation's recent history and answers with Claude.",
-      "es": "Las pruebas que hice antes del bot de Telegram en producción: un backend que recibe mensajes de WhatsApp por el webhook de Meta, guarda el historial reciente de cada conversación y responde con Claude."
+      "en": "A test of a WhatsApp chatbot: a backend that receives messages through Meta's webhook, keeps each conversation's recent history and answers with Claude. It only ran against simulated messages.",
+      "es": "Una prueba de chatbot para WhatsApp: un backend que recibe mensajes por el webhook de Meta, guarda el historial reciente de cada conversación y responde con Claude. Solo se probó con mensajes simulados."
      },
      "how": {
       "en": "Python, FastAPI and the Anthropic SDK.",

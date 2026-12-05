@@ -619,8 +619,8 @@
      "es": "Por qué existe"
     },
     "body": {
-     "en": "<p>These were the tests I ran before building the Telegram bot that is now in production. For now Claude's reply shows up in the server log; sending replies back through Meta is left for when the real credentials are in place.</p>",
-     "es": "<p>Fueron las pruebas que hice antes de construir el bot de Telegram que hoy está en producción. Por ahora la respuesta de Claude aparece en el registro del servidor; el envío de respuestas de vuelta a través de Meta queda para cuando estén las credenciales reales.</p>"
+     "en": "<p>It was a test to see how WhatsApp and Claude fit together. Sending the reply back through Meta's API is written, but it was never connected to a real number: it was only tried by simulating the webhook with curl, checking Claude's reply in the server log.</p>",
+     "es": "<p>Era una prueba para ver cómo encajan WhatsApp y Claude. El envío de la respuesta de vuelta por la API de Meta está programado, pero nunca se conectó a un número real: solo se probó simulando el webhook con curl y comprobando la respuesta de Claude en el registro del servidor.</p>"
     }
    }
   ]
