@@ -60,6 +60,7 @@ export const ui = {
   summary: { en: 'Summary', es: 'Resumen' },
   links: { en: 'Links', es: 'Enlaces' },
   liveSite: { en: 'Live site', es: 'Web en directo' },
+  privateRepo: { en: 'Private repository', es: 'Repositorio privado' },
   projectCount: { en: 'projects', es: 'proyectos' },
   switchTo: { en: 'Español', es: 'English' },
   switchLabel: { en: 'Leer en español', es: 'Read in English' },
