@@ -13,6 +13,8 @@ export type Project = {
   say: Bi | null;
   how: Bi | null;
   links: Link[];
+  /** The code lives in a private repository: the page says so instead of linking to it. */
+  private?: boolean;
   /** Where a study project comes from; shown as a tag next to its name. */
   origin?: Origin;
 };

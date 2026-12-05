@@ -132,25 +132,25 @@
  "telegram-task-agent": {
   "kpis": [
    {
-    "v": "8:30",
-    "l": {
-     "en": "morning summary",
-     "es": "resumen de la mañana"
-    }
-   },
-   {
-    "v": "17:00",
-    "l": {
-     "en": "closing summary",
-     "es": "resumen de cierre"
-    }
-   },
-   {
     "v": "daily",
     "ves": "a diario",
     "l": {
-     "en": "used by the team",
-     "es": "lo usa el equipo"
+     "en": "summaries in the group",
+     "es": "resúmenes en el grupo"
+    }
+   },
+   {
+    "v": "v1",
+    "l": {
+     "en": "in production until 2026",
+     "es": "en producción hasta 2026"
+    }
+   },
+   {
+    "v": "v2",
+    "l": {
+     "en": "in development",
+     "es": "en desarrollo"
     }
    }
   ],

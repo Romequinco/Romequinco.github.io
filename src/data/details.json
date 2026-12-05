@@ -218,20 +218,20 @@
  "telegram-task-agent": {
   "year": "2026",
   "role": {
-   "en": "Solo, in production",
-   "es": "En solitario, en producción"
+   "en": "Solo",
+   "es": "En solitario"
   },
   "context": {
-   "en": "A small energy company",
-   "es": "Una pequeña empresa del sector energético"
+   "en": "Internal tool for the companies the team manages",
+   "es": "Herramienta interna para las empresas que gestiona el equipo"
   },
   "stack": [
    "Python",
-   "python-telegram-bot",
-   "Claude (classification)",
-   "Gemini (voice transcription)",
-   "PostgreSQL (psycopg 3)",
-   "Railway"
+   "FastAPI",
+   "PostgreSQL",
+   "Cloudflare R2",
+   "Claude (Anthropic)",
+   "Telegram / WhatsApp"
   ],
   "sections": [
    {
@@ -240,8 +240,8 @@
      "es": "El problema"
     },
     "body": {
-     "en": "<p>In a small team, work gets handed out in the group chat and in voice notes, and then it disappears up the scroll. I wanted the task list to build itself from the conversation, without asking anyone to change how they talk.</p>",
-     "es": "<p>En un equipo pequeño, el trabajo se reparte en el grupo de chat y en notas de voz, y luego se pierde hacia arriba en la conversación. Quería que la lista de tareas se construyera sola a partir de lo que se habla, sin pedirle a nadie que cambie su forma de escribir.</p>"
+     "en": "<p>In a small team, work gets handed out in the group chat and in voice notes, and then it disappears up the scroll. The same happens with documents: invoices, contracts and photos of paperwork get sent to the group and are hard to find a month later. I wanted the task list and the archive to build themselves from the conversation, without asking anyone to change how they talk.</p>",
+     "es": "<p>En un equipo pequeño, el trabajo se reparte en el grupo de chat y en notas de voz, y luego se pierde hacia arriba en la conversación. Con los documentos pasa lo mismo: facturas, contratos y fotos de papeles se mandan al grupo y un mes después cuesta encontrarlos. Quería que la lista de tareas y el archivo se construyeran solos a partir de lo que se habla, sin pedirle a nadie que cambie su forma de escribir.</p>"
     }
    },
    {
@@ -250,8 +250,8 @@
      "es": "Qué hace"
     },
     "body": {
-     "en": "<p>The bot reads every message in the team group of a small energy company and classifies it as a new task, an update, a context problem or finished work. It reacts with a thumbs-up when it records something and stays quiet when a message is just chat. Voice notes are transcribed with Gemini and go through the same pipeline; photos and videos only get an acknowledgement.</p><ul><li>At 8:30 on weekdays it posts the open tasks; at 17:00 it posts the day's review.</li><li>Tasks waiting for confirmation come with inline buttons, done or still open, and that mode expires at midnight.</li><li>Commands let anyone list, create, close or change the state of a task by hand. The team uses it every day.</li></ul>",
-     "es": "<p>El bot lee cada mensaje del grupo del equipo de una pequeña empresa del sector energético y lo clasifica como tarea nueva, avance, problema de contexto o trabajo terminado. Reacciona con un pulgar arriba cuando registra algo y no dice nada cuando el mensaje es solo conversación. Las notas de voz se transcriben con Gemini y siguen el mismo camino; las fotos y los vídeos solo reciben un acuse.</p><ul><li>A las 8:30 de los días laborables publica las tareas abiertas; a las 17:00, el repaso del día.</li><li>Las tareas pendientes de confirmar llevan botones, hecha o sigue abierta, y ese modo caduca a medianoche.</li><li>Con comandos, cualquiera puede listar, crear, cerrar o cambiar de estado una tarea a mano. El equipo lo usa a diario.</li></ul>"
+     "en": "<p>The first version already ran the team's tasks from the group: it classified each message as a new task, an update, finished work or just chat, transcribed voice notes and posted daily summaries. Version 2, in development, adds:</p><ul><li>Conversation: it will answer when someone calls it \"Lapicero\" or \"Lapi\".</li><li>Documents: PDFs, photos and ZIPs will be filed on their own by company, type and period, stored in Cloudflare R2 and sent back when someone asks for them.</li></ul><p>Telegram will be the main channel, with WhatsApp ready.</p>",
+     "es": "<p>La v1 ya llevaba las tareas del equipo desde el grupo: clasificaba cada mensaje como tarea nueva, avance, trabajo terminado o simple conversación, transcribía las notas de voz y enviaba resúmenes diarios. La v2, en desarrollo, añade:</p><ul><li>Conversación: responderá cuando alguien le llame «Lapicero» o «Lapi».</li><li>Documentos: los PDF, fotos y ZIP se clasificarán solos por empresa, tipo y periodo, se guardarán en Cloudflare R2 y se devolverán cuando alguien los pida.</li></ul><p>Telegram será el canal principal y WhatsApp quedará preparado.</p>"
     }
    },
    {
@@ -260,8 +260,8 @@
      "es": "Cómo está hecho"
     },
     "body": {
-     "en": "<p>Plain Python split into handlers and scheduled jobs, the LLM calls (Claude to classify, Gemini to transcribe) and a Postgres layer with a connection pool. It runs on Railway as a worker with no public port, next to a managed Postgres, and every push to main deploys it.</p>",
-     "es": "<p>Python sencillo, separado en manejadores y tareas programadas, las llamadas a los modelos (Claude para clasificar, Gemini para transcribir) y una capa de Postgres con pool de conexiones. Corre en Railway como worker sin puerto público, junto a un Postgres gestionado, y cada push a main lo despliega.</p>"
+     "en": "<p>A Python service on FastAPI, with PostgreSQL for tasks and document metadata, Cloudflare R2 for the files and Claude (Anthropic) to classify messages and documents and to answer. It started as a task bot and is being rebuilt in phases to add documents and a second channel. The repository is private.</p>",
+     "es": "<p>Un servicio en Python con FastAPI, con PostgreSQL para las tareas y los metadatos de los documentos, Cloudflare R2 para los archivos y Claude (Anthropic) para clasificar mensajes y documentos y para responder. Empezó como un bot de tareas y se está reconstruyendo por fases para añadir los documentos y un segundo canal. El repositorio es privado.</p>"
     }
    },
    {

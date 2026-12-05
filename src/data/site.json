@@ -372,16 +372,16 @@
     },
     {
      "name": {
-      "en": "Telegram task agent",
-      "es": "Agente de tareas en Telegram"
+      "en": "Lapicero",
+      "es": "Lapicero"
      },
      "short": {
-      "en": "Turns team chat into a task list",
-      "es": "Convierte el chat del equipo en tareas"
+      "en": "Tasks and documents, from the team chat",
+      "es": "Tareas y documentos, desde el chat del equipo"
      },
      "status": {
-      "en": "In daily use",
-      "es": "En uso a diario"
+      "en": "In development",
+      "es": "En desarrollo"
      },
      "images": [
       {
@@ -421,31 +421,24 @@
        }
       },
       {
-       "svg": "<svg class=\"dg\" preserveaspectratio=\"xMinYMin meet\" role=\"img\" viewbox=\"0 0 520 330\">\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"1\" y=\"1\"></rect>\n<text x=\"16\" y=\"28\"><tspan lang=\"en\">Team group on Telegram</tspan><tspan lang=\"es\">Grupo del equipo en Telegram</tspan></text>\n<text class=\"s\" x=\"16\" y=\"48\"><tspan lang=\"en\">text messages and voice notes</tspan><tspan lang=\"es\">mensajes de texto y notas de voz</tspan></text>\n<path class=\"l\" d=\"M116,64 V128\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" x=\"126\" y=\"92\"><tspan lang=\"en\">voice notes: Gemini</tspan><tspan lang=\"es\">notas de voz: Gemini</tspan></text>\n<text class=\"s\" x=\"126\" y=\"108\"><tspan lang=\"en\">transcribes them first</tspan><tspan lang=\"es\">las transcribe antes</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"1\" y=\"132\"></rect>\n<text x=\"16\" y=\"159\"><tspan lang=\"en\">Claude classifies</tspan><tspan lang=\"es\">Claude clasifica</tspan></text>\n<text class=\"s\" x=\"16\" y=\"179\"><tspan lang=\"en\">new task, update, done or noise</tspan><tspan lang=\"es\">tarea nueva, avance, hecha o ruido</tspan></text>\n<path class=\"l\" d=\"M116,195 V258\" marker-end=\"url(#ah)\"></path>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"1\" y=\"262\"></rect>\n<text x=\"16\" y=\"289\"><tspan lang=\"en\">Postgres</tspan><tspan lang=\"es\">Postgres</tspan></text>\n<text class=\"s\" x=\"16\" y=\"309\"><tspan lang=\"en\">every task and its status</tspan><tspan lang=\"es\">cada tarea y su estado</tspan></text>\n<path class=\"l\" d=\"M232,293 H372 V198\" marker-end=\"url(#ah)\"></path>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"288\" y=\"132\"></rect>\n<text x=\"303\" y=\"159\"><tspan lang=\"en\">Weekday schedule</tspan><tspan lang=\"es\">Horario de lunes a viernes</tspan></text>\n<text class=\"s\" x=\"303\" y=\"179\"><tspan lang=\"en\">8:30 open tasks, 17:00 review</tspan><tspan lang=\"es\">8:30 tareas abiertas, 17:00 repaso</tspan></text>\n<path class=\"l\" d=\"M403,131 V32 H236\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" text-anchor=\"end\" x=\"393\" y=\"78\"><tspan lang=\"en\">posts the summary,</tspan><tspan lang=\"es\">publica el resumen,</tspan></text>\n<text class=\"s\" text-anchor=\"end\" x=\"393\" y=\"94\"><tspan lang=\"en\">with buttons to</tspan><tspan lang=\"es\">con botones para</tspan></text>\n<text class=\"s\" text-anchor=\"end\" x=\"393\" y=\"110\"><tspan lang=\"en\">confirm what's done</tspan><tspan lang=\"es\">confirmar lo hecho</tspan></text>\n</svg>",
+       "svg": "<svg class=\"dg\" preserveaspectratio=\"xMinYMin meet\" role=\"img\" viewbox=\"0 0 520 330\">\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"1\" y=\"1\"></rect>\n<text x=\"16\" y=\"28\"><tspan lang=\"en\">Team group on Telegram</tspan><tspan lang=\"es\">Grupo del equipo en Telegram</tspan></text>\n<text class=\"s\" x=\"16\" y=\"48\"><tspan lang=\"en\">text messages and voice notes</tspan><tspan lang=\"es\">mensajes de texto y notas de voz</tspan></text>\n<path class=\"l\" d=\"M116,64 V128\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" x=\"126\" y=\"92\"><tspan lang=\"en\">voice notes are</tspan><tspan lang=\"es\">las notas de voz</tspan></text>\n<text class=\"s\" x=\"126\" y=\"108\"><tspan lang=\"en\">transcribed first</tspan><tspan lang=\"es\">se transcriben antes</tspan></text>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"1\" y=\"132\"></rect>\n<text x=\"16\" y=\"159\"><tspan lang=\"en\">Claude classifies</tspan><tspan lang=\"es\">Claude clasifica</tspan></text>\n<text class=\"s\" x=\"16\" y=\"179\"><tspan lang=\"en\">new task, update, done or noise</tspan><tspan lang=\"es\">tarea nueva, avance, hecha o ruido</tspan></text>\n<path class=\"l\" d=\"M116,195 V258\" marker-end=\"url(#ah)\"></path>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"1\" y=\"262\"></rect>\n<text x=\"16\" y=\"289\"><tspan lang=\"en\">Postgres</tspan><tspan lang=\"es\">Postgres</tspan></text>\n<text class=\"s\" x=\"16\" y=\"309\"><tspan lang=\"en\">every task and its status</tspan><tspan lang=\"es\">cada tarea y su estado</tspan></text>\n<path class=\"l\" d=\"M232,293 H372 V198\" marker-end=\"url(#ah)\"></path>\n<rect class=\"b\" height=\"62\" rx=\"3\" width=\"230\" x=\"288\" y=\"132\"></rect>\n<text x=\"303\" y=\"159\"><tspan lang=\"en\">Weekday schedule</tspan><tspan lang=\"es\">Horario de lunes a viernes</tspan></text>\n<text class=\"s\" x=\"303\" y=\"179\"><tspan lang=\"en\">8:30 open tasks, 17:00 review</tspan><tspan lang=\"es\">8:30 tareas abiertas, 17:00 repaso</tspan></text>\n<path class=\"l\" d=\"M403,131 V32 H236\" marker-end=\"url(#ah)\"></path>\n<text class=\"s\" text-anchor=\"end\" x=\"393\" y=\"78\"><tspan lang=\"en\">posts the summary,</tspan><tspan lang=\"es\">publica el resumen,</tspan></text>\n<text class=\"s\" text-anchor=\"end\" x=\"393\" y=\"94\"><tspan lang=\"en\">with buttons to</tspan><tspan lang=\"es\">con botones para</tspan></text>\n<text class=\"s\" text-anchor=\"end\" x=\"393\" y=\"110\"><tspan lang=\"en\">confirm what's done</tspan><tspan lang=\"es\">confirmar lo hecho</tspan></text>\n</svg>",
        "caption": {
-        "en": "How the bot works: from the group's messages to the daily summaries",
-        "es": "Cómo funciona el bot: de los mensajes del grupo a los resúmenes del día"
+        "en": "How Lapicero handles tasks: from the group's messages to the daily summaries",
+        "es": "Cómo lleva Lapicero las tareas: de los mensajes del grupo a los resúmenes del día"
        }
       }
      ],
      "say": {
-      "en": "A bot in the team group of a small energy company. It reads every message and voice note, picks out new tasks, updates and finished work, and posts a summary at 8:30 and 17:00 on weekdays, with buttons to confirm what got done. The team uses it every day.",
-      "es": "Un bot en el grupo del equipo de una pequeña empresa del sector energético. Lee cada mensaje y nota de voz, detecta tareas nuevas, avances y trabajo terminado, y publica un resumen a las 8:30 y a las 17:00 de lunes a viernes, con botones para confirmar lo que está hecho. El equipo lo usa a diario."
+      "en": "An internal AI agent to run the tasks and documents of the companies we manage from a group chat. The first version already listened to the team's Telegram group, picked out new tasks, updates and finished work, transcribed voice notes and posted daily summaries. Version 2, in development, will be conversational (it will answer when someone calls it \"Lapicero\" or \"Lapi\") and will file documents on its own (PDFs, photos, ZIPs) by company, type and period, store them in Cloudflare R2 and send them back when asked. Telegram will be the main channel, with WhatsApp ready.",
+      "es": "Un agente de IA interno para llevar las tareas y los documentos de las empresas que gestionamos desde un grupo de chat. La v1 ya escuchaba el grupo de Telegram del equipo, detectaba tareas nuevas, avances y trabajo terminado, transcribía las notas de voz y enviaba resúmenes diarios. La v2, en desarrollo, será conversacional (responderá cuando alguien le llame «Lapicero» o «Lapi») y clasificará sola los documentos (PDF, fotos, ZIP) por empresa, tipo y periodo, los guardará en Cloudflare R2 y los devolverá cuando se le pidan. Telegram será el canal principal y WhatsApp quedará preparado."
      },
      "how": {
-      "en": "Python, Claude for classification, Gemini for voice notes and Postgres, running on Railway.",
-      "es": "Python, Claude para clasificar, Gemini para las notas de voz y Postgres, en Railway."
+      "en": "Python, FastAPI, PostgreSQL, Cloudflare R2 and Claude, being rebuilt in phases. The repository is private.",
+      "es": "Python, FastAPI, PostgreSQL, Cloudflare R2 y Claude, en reconstrucción por fases. El repositorio es privado."
      },
-     "links": [
-      {
-       "href": "https://github.com/Romequinco/telegram-task-agent",
-       "label": {
-        "en": "Code on GitHub",
-        "es": "Código en GitHub"
-       }
-      }
-     ],
-     "slug": "telegram-task-agent"
+     "links": [],
+     "slug": "telegram-task-agent",
+     "private": true
     },
     {
      "name": {

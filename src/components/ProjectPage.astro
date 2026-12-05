@@ -36,6 +36,7 @@ const groupHome = `${paths.home(lang)}#g-${group.id}`;
       {p.status && <span class="badge" set:html={t(p.status, lang)} />}
       {d.year && <span class="badge">{d.year}</span>}
       {d.context && <span class="badge" set:html={t(d.context, lang)} />}
+      {p.private && <span class="badge">{ui.privateRepo[lang]}</span>}
     </div>
     {links.length > 0 && (
       <div class="actions">
@@ -72,6 +73,7 @@ const groupHome = `${paths.home(lang)}#g-${group.id}`;
         {links.length > 0 && (
           <div><dt>{ui.links[lang]}</dt><dd class="links">{links.map((l) => <a href={l.href} set:html={t(l.label, lang)} />)}</dd></div>
         )}
+        {p.private && links.length === 0 && <div><dt>{ui.links[lang]}</dt><dd>{ui.privateRepo[lang]}</dd></div>}
       </dl>
     </div>
     <div class="box">
