@@ -1,0 +1,206 @@
+/* Ajustes para pantallas pequeñas y medianas (móviles, tablets y portátiles hasta 1366 px, también en
+   horizontal y con poca altura). Lo mantiene el agente de resoluciones bajas; el detalle de cada cambio
+   está en RESPONSIVE-BAJO.md. Se carga después de styles.css y legal.css, así que con la misma
+   especificidad gana este archivo. No añade animaciones. Puntos de corte de styles.css: 1080, 900, 560. */
+
+
+/* 1. Cabecera: el logo nunca se encoge ni los textos se parten en dos líneas
+   ------------------------------------------------------------------------- */
+.logo{flex-shrink:0}
+.menu a,.btn-pedido,.abrir-menu,.volver{white-space:nowrap}
+/* Titulares: si una palabra larga (PT, FR) no cabe, se parte en vez de desbordar */
+h1,h2,h3,h4{overflow-wrap:break-word}
+
+
+/* 2. Menú plegado también entre 901 y 1099 px (y hasta 1199 px en pantallas táctiles).
+   A 1024 px las cinco entradas, el selector de idioma y «Mi pedido» no caben con holgura: el logo
+   se encogía a 215 px y «Cómo trabajamos», «Quiénes somos» y «Mi pedido» se partían en dos líneas
+   (y en francés o portugués los textos del menú son más largos).
+   Son las mismas reglas que styles.css aplica por debajo de 900 px.
+   ------------------------------------------------------------------------- */
+@media (min-width:901px) and (max-width:1099px),(pointer:coarse) and (min-width:901px) and (max-width:1199px){
+  .cabecera .wrap{gap:20px}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--hormigon);flex-direction:column;gap:0;padding:8px 32px 16px;border-bottom:2px solid var(--tinta);margin:0}
+  .menu.abierto{display:flex}
+  .menu a{display:block;padding:11px 0}
+  .abrir-menu{display:block;margin-left:auto;min-height:44px}
+  .btn-pedido{min-height:44px}
+}
+/* 1100–1199 px con ratón: menú en línea, más apretado */
+@media (min-width:1100px) and (max-width:1199px){
+  .cabecera .wrap{gap:18px}
+  .menu{gap:16px}
+}
+
+
+/* 3. Menú desplegable: si no cabe en la pantalla (móvil en horizontal), se desplaza por dentro
+   ------------------------------------------------------------------------- */
+@media (max-width:1099px),(pointer:coarse) and (max-width:1199px){
+  .menu{max-height:calc(100vh - 74px);max-height:calc(100dvh - 74px);overflow-y:auto;overscroll-behavior:contain}
+  .idioma-menu a{display:inline-flex;align-items:center;min-height:44px}
+}
+
+
+/* 4. Objetivos táctiles de 44 px en cualquier pantalla táctil (tablets en horizontal, portátiles táctiles)
+   ------------------------------------------------------------------------- */
+@media (pointer:coarse){
+  .filtros button,.btn-pedido,.abrir-menu{min-height:44px}
+}
+@media (pointer:coarse) and (min-width:1200px){
+  .menu a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media (max-width:900px),(pointer:coarse){
+  /* Selector de idioma: enlaces sin JS y botón del desplegable (js/idiomas.js) */
+  .idiomas a{min-height:44px;min-width:44px}
+  .idiomas-boton{padding-inline:12px}
+  .logo{display:flex;align-items:center;min-height:44px}
+  .volver{display:inline-flex;align-items:center;min-height:44px}
+  /* Enlaces del pie y de contacto: área de toque de 44 px sin mover el diseño */
+  .pie li a{display:inline-flex;align-items:center;min-height:44px}
+  .pie ul{gap:0}
+  .contacto address a{display:inline-block;padding-block:12px;margin-block:-12px}
+}
+
+
+/* 5. Tablets (561–900 px): cabecera sin solapes y catálogo a 3 columnas
+   ------------------------------------------------------------------------- */
+@media (min-width:561px) and (max-width:900px){
+  .cabecera .wrap{gap:16px}
+}
+/* A 768 px dos columnas daban tarjetas de 343 px con la foto a pantalla casi completa */
+@media (min-width:700px) and (max-width:900px){
+  .cat{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .producto-pie{flex-wrap:wrap}
+}
+
+
+/* 6. Móvil (≤ 639 px): cabecera compacta, «Mi pedido» de 44 × 44 con el contador en la esquina
+   ------------------------------------------------------------------------- */
+@media (max-width:639px){
+  .btn-pedido .ico{display:block}
+  .btn-pedido .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .btn-pedido{position:relative;justify-content:center;width:44px;height:44px;padding:0}
+  .btn-pedido .n{position:absolute;top:-9px;right:-9px;min-width:20px;height:20px;font-size:12.5px;padding:0 4px;border:2px solid var(--hormigon);box-sizing:content-box}
+}
+@media (max-width:560px){
+  .cabecera .wrap{gap:10px}
+}
+/* Menos de 375 px: «Menú» pasa a icono de tres rayas (el nombre accesible sigue siendo «Menú») */
+@media (max-width:374px){
+  .abrir-menu{position:relative;width:44px;height:44px;padding:0;font-size:0;color:transparent}
+  .abrir-menu::before,.abrir-menu::after{content:"";position:absolute;left:11px;right:11px;top:50%;height:2.5px;margin-top:-1.25px;background:var(--tinta)}
+  .abrir-menu::before{box-shadow:0 -7px 0 var(--tinta)}
+  .abrir-menu::after{transform:translateY(7px)}
+  .abrir-menu[aria-expanded="true"]::before{box-shadow:none;transform:rotate(45deg)}
+  .abrir-menu[aria-expanded="true"]::after{transform:rotate(-45deg)}
+}
+/* 320–359 px: margen lateral de 16 px para que el logo quede en ~184 px (a 320 px se quedaba en 120) */
+@media (max-width:359px){
+  .wrap{padding-inline:16px}
+  .menu{padding-inline:16px}
+  .cabecera .wrap{gap:8px}
+  .logo img{height:auto;width:184px}
+  .cat{gap:10px}
+}
+
+
+/* 7. Texto: cuerpo de 15 px como mínimo en móvil y tablet
+   ------------------------------------------------------------------------- */
+@media (max-width:900px){
+  .nota,.datos dd,.campo label,.check,.info-datos,.pie,.opinion figcaption,.panel li,.panel .falta,.panel .cerrar{font-size:15px}
+  .campo label small{font-size:14px}
+  .producto .origen{font-size:14px}
+  .producto .formato{font-size:15px}
+  .producto .precio small{font-size:14px}
+  .producto button{font-size:15px}
+  .nota-pie{font-size:13.5px}
+  .prosa table{font-size:15px}
+}
+
+
+/* 8. Texto justificado: en columnas estrechas abría «ríos» (sobre todo en la información de
+   protección de datos, a 13 px). Por debajo de 600 px va alineado a la izquierda.
+   ------------------------------------------------------------------------- */
+@media (max-width:600px){
+  .intro,.nosotros p,.faq details p,.mas p,.contacto .intro,.info-datos,.nota,
+  .prosa p,.prosa li,.prosa dd{text-align:left;-webkit-hyphens:manual;hyphens:manual}
+}
+/* Correos y direcciones largas: se parten antes que desbordar */
+.info-datos,.prosa,.contacto address{overflow-wrap:break-word}
+
+
+/* 9. Catálogo y formulario en móvil
+   ------------------------------------------------------------------------- */
+@media (max-width:560px){
+  .formulario .btn{justify-self:stretch}
+  .producto .precio small{line-height:1.3}
+}
+
+
+/* 10. Panel «Mi pedido» en pantallas estrechas
+   ------------------------------------------------------------------------- */
+@media (max-width:420px){
+  .panel{border-left:0}
+  .panel header{padding:10px 16px}
+  .panel h2{font-size:30px}
+  .panel ol{padding:0 16px 8px}
+  .panel footer{padding:14px 16px;gap:8px}
+  .panel .total output{font-size:28px}
+  .panel .vacio{padding:24px 16px}
+  .panel .pasar{padding-block:13px}
+}
+/* Menos de 380 px: el nombre del producto ocupa la línea entera; debajo van la referencia y el precio,
+   a la izquierda, y la cantidad, a la derecha (una fila menos por producto) */
+@media (max-width:379px){
+  .panel li{gap:6px 12px}
+  .panel li>span{grid-column:1 / -1}
+  .panel li .cantidad{grid-row:2}
+}
+
+
+/* 11. Móvil en horizontal y pantallas muy bajas (≤ 500 px de alto)
+   ------------------------------------------------------------------------- */
+@media (orientation:landscape) and (max-height:500px){
+  html{scroll-padding-top:68px}
+  .cabecera .wrap{min-height:56px}
+  .logo img{height:28px}
+  .menu{max-height:calc(100vh - 58px);max-height:calc(100dvh - 58px)}
+  .menu a{padding-block:10px}
+  .hero{padding-block:20px 28px}
+  .hero h1{font-size:clamp(34px,5.6vw,48px)}
+  .hero .lead{font-size:16px;margin:12px 0 18px}
+  .foto>img{height:220px}
+  .seccion{padding:52px 0}
+
+  /* Panel del pedido a dos columnas: líneas a la izquierda, total y botón a la derecha */
+  .panel{width:min(700px,100%);display:grid;grid-template-columns:minmax(0,1fr) 260px;grid-template-rows:auto minmax(0,1fr)}
+  .panel header{grid-column:1/-1;padding:8px 22px}
+  .panel h2{font-size:28px}
+  .panel ol,.panel .vacio{grid-column:1;grid-row:2;min-height:0}
+  .panel .vacio{padding:18px 22px}
+  .panel footer{grid-column:2;grid-row:2;border-top:0;border-left:2px solid var(--tinta);align-content:start;overflow:auto;padding:16px 18px}
+  .panel .total{flex-direction:column;align-items:flex-start;gap:6px}
+}
+/* Desde 640 px de ancho en horizontal, la portada vuelve a dos columnas (texto y foto) */
+@media (orientation:landscape) and (max-height:500px) and (min-width:640px){
+  .hero{grid-template-columns:1.15fr .85fr;gap:28px}
+  .foto>img{height:calc(100vh - 106px);height:calc(100dvh - 106px);min-height:200px;max-height:330px}
+}
+@media (orientation:landscape) and (max-height:500px) and (max-width:559px){
+  .panel{display:flex}
+  .panel footer{border-left:0;border-top:2px solid var(--tinta)}
+}
+
+
+/* 12. Páginas legales: logo + «Volver al inicio» + idioma no caben en una línea por debajo de 560 px
+   (a 320 px el logo se quedaba en 65 px y «Volver al inicio» ocupaba tres líneas). Fila 1: logo e
+   idioma; fila 2: «Volver al inicio». Con dos filas la cabecera deja de ser fija.
+   ------------------------------------------------------------------------- */
+@media (max-width:560px){
+  .cabecera:not(:has(.menu)){position:relative}
+  .cabecera:not(:has(.menu)) .wrap{flex-wrap:wrap;gap:0 16px;padding-block:6px 4px}
+  .cabecera:not(:has(.menu)) .idiomas{margin-left:auto}
+  .cabecera:not(:has(.menu)) .volver{order:3;margin-left:0}
+  html:not(:has(#menu)){scroll-padding-top:16px}
+  .legal{padding:32px 0 72px}
+}
