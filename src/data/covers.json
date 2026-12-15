@@ -819,6 +819,12 @@
    "es": "Consultoría de negocio · 3D en WebGL"
   }
  },
+ "web-eurocode": {
+  "facts": {
+   "en": "Food wholesaler · 4 languages",
+   "es": "Mayorista de alimentación · 4 idiomas"
+  }
+ },
  "doc-systems": {
   "brand": "#F2A65A",
   "kpis": [

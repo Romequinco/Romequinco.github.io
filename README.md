@@ -2,7 +2,7 @@
 
 **Web personal de Óscar Romero Quincoces, en inglés (`/`) y en español (`/es/`): portada con proyectos, una página por proyecto y CV. Hecha con [Astro](https://astro.build) y publicada en GitHub Pages.**
 
-> **Estado (diciembre de 2026):** en producción. Cada push a `main` la publica automáticamente. Hoy recoge 43 proyectos en tres grupos (9 productos y herramientas, 26 trabajos de investigación y del máster, 8 webs para empresas).
+> **Estado (diciembre de 2026):** en producción. Cada push a `main` la publica automáticamente. Hoy recoge 44 proyectos en tres grupos (9 productos y herramientas, 26 trabajos de investigación y del máster, 9 webs para empresas).
 
 > **EN** — Personal website of Óscar Romero Quincoces in English (`/`) and Spanish (`/es/`): home page with projects, one page per project and a CV.
 > Built with Astro and deployed to GitHub Pages on every push to `main`.
